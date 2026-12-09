@@ -12,6 +12,7 @@ bookmaker : les prédictions sont calculées, mais les value bets ne peuvent pas
 pas disponible.
 
 Fichiers utilisés (branche master, dossier de saison « AAAA-AA ») :
+    # Premières divisions
     E0  -> en.1.json   (Premier League)
     F1  -> fr.1.json   (Ligue 1)
     D1  -> de.1.json   (Bundesliga)
@@ -19,6 +20,17 @@ Fichiers utilisés (branche master, dossier de saison « AAAA-AA ») :
     SP1 -> es.1.json   (La Liga)
     P1  -> pt.1.json   (Primeira Liga)
     N1  -> nl.1.json   (Eredivisie)
+    T1  -> tr.1.json   (Süper Lig)
+    SC0 -> sc.1.json   (Scottish Premiership)
+    G1  -> gr.1.json   (Super League Greece)
+    # Deuxièmes divisions
+    E1  -> en.2.json   (Championship)
+    F2  -> fr.2.json   (Ligue 2)
+    D2  -> de.2.json   (2. Bundesliga)
+    I2  -> it.2.json   (Serie B)
+    SP2 -> es.2.json   (Segunda División)
+    P2  -> pt.2.json   (Liga Portugal 2)
+    T2  -> tr.2.json   (1. Lig Turkey)
 
 URL de base : https://raw.githubusercontent.com/openfootball/football.json/master
 
@@ -42,6 +54,7 @@ BASE_URL = "https://raw.githubusercontent.com/openfootball/football.json/master"
 
 # Code Football-Data -> nom de fichier OpenFootball
 LEAGUE_FILES: dict[str, str] = {
+    # Premières divisions
     "E0": "en.1.json",
     "F1": "fr.1.json",
     "D1": "de.1.json",
@@ -49,8 +62,17 @@ LEAGUE_FILES: dict[str, str] = {
     "SP1": "es.1.json",
     "P1": "pt.1.json",
     "N1": "nl.1.json",
-    # Deuxièmes divisions : seule la Championship est publiée par OpenFootball
+    "T1": "tr.1.json",
+    "SC0": "sc.1.json",
+    "G1": "gr.1.json",
+    # Deuxièmes divisions
     "E1": "en.2.json",
+    "F2": "fr.2.json",
+    "D2": "de.2.json",
+    "I2": "it.2.json",
+    "SP2": "es.2.json",
+    "P2": "pt.2.json",
+    "T2": "tr.2.json",
 }
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))

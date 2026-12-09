@@ -278,9 +278,13 @@ class MatchService:
         except Exception:
             return None
 
-    def train_engines(self, df):
+    def train_engines(self, df, xg_data: dict | None = None):
         """
         Entraîne les moteurs de prédiction.
+
+        Args:
+            df: DataFrame d'entraînement
+            xg_data: dict {league_code: xg_data} depuis Understat (optionnel)
 
         Returns:
             (engines, pooled) où engines est un dict {code ligue: moteur} si
@@ -295,13 +299,13 @@ class MatchService:
                 if subset.empty:
                     continue
                 league_engine = PredictionEngine()
-                league_engine.train(subset)
+                league_engine.train(subset, xg_data=xg_data.get(code) if xg_data else None)
                 if calibrator is not None:
                     league_engine.set_calibrator(calibrator)
                 engines[code] = league_engine
 
         pooled = PredictionEngine()
-        pooled.train(df)
+        pooled.train(df, xg_data=xg_data)
         if calibrator is not None:
             pooled.set_calibrator(calibrator)
         return engines, pooled

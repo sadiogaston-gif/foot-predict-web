@@ -66,6 +66,7 @@ if ROOT not in sys.path:
 from backend.fixtures_openfootball import build_fixtures as build_openfootball_fixtures  # noqa: E402
 from backend.service import DATA_DIR, LEAGUE_META, service  # noqa: E402
 from backend.team_mapping import map_fixture_teams, normalize_name  # noqa: E402
+from backend.understat import fetch_all_leagues_xg  # noqa: E402
 from data_loader import clean_data  # noqa: E402
 from prediction_engine import PredictionEngine  # noqa: E402
 
@@ -708,7 +709,7 @@ def build_all_fixtures(api_key: str) -> tuple[pd.DataFrame, dict]:
 
 def run_pipeline() -> dict:
     """
-    Exécute le pipeline complet : A -> B (Odds API ou repli) -> C -> D.
+    Exécute le pipeline complet : A -> B (Odds API ou repli) -> XG -> C -> D.
 
     Returns:
         dict de suivi : {"status": "ok"|"skipped", ...}.
@@ -733,13 +734,21 @@ def run_pipeline() -> dict:
         )
         return {"status": "skipped", "reason": "fixtures_unavailable", "downloaded": downloaded}
 
-    # Étape C : (re)calcul du moteur
+    # Étape XG : récupération des données xG (Understat) pour enrichir l'entraînement
+    logging.info("[UPDATE] Étape XG : récupération des données xG (Understat)...")
+    xg_data = fetch_all_leagues_xg(allow_stale=True)
+    xg_leagues = list(xg_data.keys())
+    logging.info("[UPDATE] Étape XG : données xG récupérées pour %d championnats : %s",
+                 len(xg_leagues), ", ".join(xg_leagues) if xg_leagues else "aucun")
+
+    # Étape C : (re)calcul du moteur (avec xG si disponible)
     training_df = load_cached_training_data()
     if training_df is None or training_df.empty:
         raise RuntimeError("Aucune donnée d'entraînement exploitable trouvée dans data/raw/.")
 
     # Un moteur par championnat si activé (config.USE_PER_LEAGUE_ENGINES)
-    engines, pooled_engine = service.train_engines(training_df)
+    # Passer les données xG à l'entraînement
+    engines, pooled_engine = service.train_engines(training_df, xg_data=xg_data)
     logging.info(
         "[UPDATE] Étape C : moteurs entraînés sur %d matchs (%d moteurs, eq. pooled=%d).",
         len(training_df), len(engines), len(pooled_engine.teams),
@@ -773,6 +782,7 @@ def run_pipeline() -> dict:
         "window": meta.get("window"),
         "unmapped": meta.get("unmapped", []),
         "quota_remaining": (meta.get("quota") or {}).get("remaining"),
+        "xg_leagues": xg_leagues,
     }
 
 

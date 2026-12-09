@@ -318,10 +318,48 @@ class PredictionEngine:
             self.defense[t] = self._defense_force(t)
         self.trained = True
 
+    def _init_forces_from_xg(self, xg_data: dict):
+        """
+        Initialise les forces attaque/défense depuis les données xG Understat.
+        Utilise xG comme prior pour l'attaque, xGA pour la défense.
+        Normalise par rapport à la moyenne de ligue.
+        """
+        if not xg_data:
+            return
+        
+        # Calculer les moyennes de ligue pour normaliser
+        all_xg = [v.get("xG", 0) for v in xg_data.values() if v.get("xG") is not None]
+        all_xga = [v.get("xGA", 0) for v in xg_data.values() if v.get("xGA") is not None]
+        
+        if not all_xg or not all_xga:
+            return
+        
+        avg_xg = sum(all_xg) / len(all_xg)
+        avg_xga = sum(all_xga) / len(all_xga)
+        
+        for team, data in xg_data.items():
+            if team not in self.teams:
+                self._init_team(team)
+            
+            xg = data.get("xG")
+            xga = data.get("xGA")
+            
+            if xg is not None and avg_xg > 0:
+                # Ratio xG / moyenne ligue -> force attaque
+                self.attack[team] = xg / avg_xg
+                self.attack_sum[team] = xg
+                self.attack_weight_sum[team] = 1.0
+            
+            if xga is not None and avg_xga > 0:
+                # Ratio xGA / moyenne ligue -> force défense (inversé: moins on encaisse, plus fort)
+                self.defense[team] = avg_xga / xga if xga > 0 else 1.0
+                self.defense_sum[team] = xga
+                self.defense_weight_sum[team] = 1.0
+
     # ------------------------------------------------------------------
     # Entraînement
     # ------------------------------------------------------------------
-    def train(self, df, cutoff_date=None):
+    def train(self, df, cutoff_date=None, xg_data: dict | None = None):
         """
         Entraînement chronologique sur un DataFrame trié par date.
 
@@ -330,6 +368,8 @@ class PredictionEngine:
             cutoff_date: date limite optionnelle (exclusive). Seuls les matchs
                          STRICTEMENT antérieurs sont utilisés. Indispensable
                          pour le warm-up du backtesting (zéro fuite de données).
+            xg_data: dict optionnel {team_name: {xG, xGA, ...}} depuis Understat
+                     pour enrichir les features d'attaque/défense.
 
         Returns:
             self
@@ -362,6 +402,17 @@ class PredictionEngine:
                 match_date, home, away, fthg, ftag = values[:5]
                 xgh = values[5] if has_xg else None
                 xga = values[6] if has_xg else None
+                
+                # Enrichir avec xG Understat si disponible
+                if xg_data:
+                    home_xg = xg_data.get(home, {})
+                    away_xg = xg_data.get(away, {})
+                    # Utiliser xG Understat comme prior si pas de xG historique
+                    if xgh is None and home_xg.get("xG") is not None:
+                        xgh = home_xg["xG"]
+                    if xga is None and away_xg.get("xGA") is not None:
+                        xga = away_xg["xGA"]
+                
                 self.update_match(
                     home,
                     away,
@@ -371,6 +422,10 @@ class PredictionEngine:
                     xgh=xgh,
                     xga=xga,
                 )
+
+        # Si xG Understat disponible, initialiser les forces attaque/défense
+        if xg_data:
+            self._init_forces_from_xg(xg_data)
 
         self.finalize_forces()
         return self
