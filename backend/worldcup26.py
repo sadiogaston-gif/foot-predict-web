@@ -323,6 +323,30 @@ def fetch_all_leagues_fixtures(limit_per_league: int = 50) -> dict[str, list[dic
     return results
 
 
+# Mapping ligue -> fuseau horaire local
+LEAGUE_TIMEZONES: dict[str, str] = {
+    "E0": "Europe/London", "E1": "Europe/London", "E2": "Europe/London", "E3": "Europe/London",
+    "SP1": "Europe/Madrid", "SP2": "Europe/Madrid",
+    "F1": "Europe/Paris", "F2": "Europe/Paris",
+    "D1": "Europe/Berlin", "D2": "Europe/Berlin",
+    "I1": "Europe/Rome", "I2": "Europe/Rome",
+    "N1": "Europe/Amsterdam",
+    "P1": "Europe/Lisbon", "P2": "Europe/Lisbon",
+    "T1": "Europe/Istanbul", "T2": "Europe/Istanbul",
+    "SC0": "Europe/London",
+    "G1": "Europe/Athens",
+    "B1": "Europe/Brussels",
+    "A1": "Europe/Vienna",
+    "AR1": "America/Argentina/Buenos_Aires",
+    "BR1": "America/Sao_Paulo",
+    "JP1": "Asia/Tokyo",
+    "MLS": "America/New_York",
+    "MX1": "America/Mexico_City",
+    "SA1": "Asia/Riyadh",
+    "JP1": "Asia/Tokyo",
+}
+
+
 def normalize_fixture_for_pipeline(fixture: dict, league_code: str) -> dict | None:
     """
     Normalise un fixture worldcup26 (format normalisé par _normalize_event) 
@@ -338,11 +362,11 @@ def normalize_fixture_for_pipeline(fixture: dict, league_code: str) -> dict | No
             "cancelled": "postponed",
         }
         
-        # Date/heure
+        # Date/heure UTC depuis l'API
         utc_str = fixture.get("utcTime") or fixture.get("date")
         if not utc_str:
             return None
-        dt = datetime.fromisoformat(utc_str.replace("Z", "+00:00"))
+        dt_utc = datetime.fromisoformat(utc_str.replace("Z", "+00:00"))
         
         home = fixture.get("homeTeam")
         away = fixture.get("awayTeam")
@@ -350,19 +374,25 @@ def normalize_fixture_for_pipeline(fixture: dict, league_code: str) -> dict | No
         if not home or not away:
             return None
         
+        # Convertir UTC -> fuseau local de la ligue
+        tz_name = LEAGUE_TIMEZONES.get(league_code, "Europe/Paris")
+        from zoneinfo import ZoneInfo
+        tz = ZoneInfo(tz_name)
+        dt_local = dt_utc.astimezone(tz)
+        
         return {
             "Div": league_code,
-            "Date": dt.strftime("%d/%m/%Y"),
-            "Time": dt.strftime("%H:%M"),
-            "HomeTeam": home,
-            "AwayTeam": away,
+            "Date": dt_local.strftime("%d/%m/%Y"),
+            "Time": dt_local.strftime("%H:%M"),  # Heure LOCALE de la ligue
+            "HomeTeam": fixture.get("homeTeam"),
+            "AwayTeam": fixture.get("awayTeam"),
             "B365H": None,
             "B365D": None,
             "B365A": None,
-            "OriginalDate": dt.strftime("%Y-%m-%d"),
+            "OriginalDate": dt_local.strftime("%Y-%m-%d"),
             "OddsSource": "worldcup26",
             "BookmakerCount": 0,
-            "CommenceTimeUTC": dt.strftime("%Y-%m-%dT%H:%M:%SZ"),
+            "CommenceTimeUTC": dt_utc.strftime("%Y-%m-%dT%H:%M:%SZ"),  # UTC inchangé
             "Status": status_map.get(fixture.get("status", "").lower(), "scheduled"),
             "EventId": fixture.get("event_id") or fixture.get("id"),
         }
