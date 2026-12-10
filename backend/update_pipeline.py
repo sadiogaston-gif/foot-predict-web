@@ -67,6 +67,7 @@ from backend.fixtures_openfootball import build_fixtures as build_openfootball_f
 from backend.service import DATA_DIR, LEAGUE_META, service  # noqa: E402
 from backend.team_mapping import map_fixture_teams, normalize_name  # noqa: E402
 from backend.understat import fetch_all_leagues_xg  # noqa: E402
+from backend.worldcup26 import fetch_all_leagues_fixtures  # noqa: E402
 from data_loader import clean_data  # noqa: E402
 from prediction_engine import PredictionEngine  # noqa: E402
 
@@ -673,6 +674,19 @@ def build_all_fixtures(api_key: str) -> tuple[pd.DataFrame, dict]:
             metas.append(openfootball_meta)
     except Exception:
         logging.exception("[UPDATE] Calendrier OpenFootball indisponible.")
+
+    # 4) WorldCup26 (API libre, sans clé, 35 ligues)
+    try:
+        wc26_frames = fetch_all_leagues_fixtures(limit_per_league=50)
+        if wc26_frames:
+            for code, fixtures in wc26_frames.items():
+                if fixtures:
+                    df = pd.DataFrame([normalize_fixture_for_pipeline(f, code) for f in fixtures if normalize_fixture_for_pipeline(f, code)])
+                    if not df.empty:
+                        frames.append(_normalise_frame(df))
+            metas.append({"source": "worldcup26", "count": sum(len(f) for f in wc26_frames.values())})
+    except Exception:
+        logging.exception("[UPDATE] WorldCup26 API indisponible.")
 
     merged = merge_fixture_frames(frames)
     sources = list(dict.fromkeys(str(meta.get("source")) for meta in metas))
