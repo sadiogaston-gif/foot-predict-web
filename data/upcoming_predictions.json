@@ -1,129 +1,18 @@
 {
-  "generated_at": "2026-12-16T03:29:16Z",
-  "count": 193,
+  "generated_at": "2026-12-17T18:56:12Z",
+  "count": 194,
   "meta": {
     "source": "hybrid:fixtures.csv+openfootball",
     "sources": [
       "fixtures.csv",
       "openfootball"
     ],
-    "count": 193,
+    "count": 194,
     "rows_with_odds": 1,
     "horizon_days": 21,
     "note": "Affiches fusionnées (The Odds API si clé, fixtures.csv, OpenFootball). 1 affiche(s) avec cotes bookmaker ; profondeur 21 jours."
   },
   "matches": [
-    {
-      "id": "m_38e64f98772",
-      "league_code": "G1",
-      "league": "Super League",
-      "league_long": "Super League (Grèce)",
-      "country": "Grèce",
-      "date": "2026-12-16",
-      "time": "17:00",
-      "kickoff": "2026-12-16T16:00:00Z",
-      "kickoff_utc": "2026-12-16T16:00:00Z",
-      "CommenceTimeUTC": null,
-      "home_team": "Atromitos",
-      "away_team": "AEK",
-      "elo": {
-        "home": 1416.9,
-        "away": 1891.1
-      },
-      "lambdas": {
-        "home": 0.62,
-        "away": 2.208
-      },
-      "probabilities": {
-        "home": 17.05,
-        "draw": 20.28,
-        "away": 62.66
-      },
-      "over_2_5": 52.44,
-      "under_2_5": 47.56,
-      "btts_yes": 42.01,
-      "btts_no": 57.99,
-      "top_scores": [
-        {
-          "score": "0-2",
-          "probability": 14.57
-        },
-        {
-          "score": "0-1",
-          "probability": 11.88
-        },
-        {
-          "score": "0-3",
-          "probability": 10.72
-        }
-      ],
-      "odds": {
-        "home": 6.25,
-        "draw": 4.33,
-        "away": 1.45,
-        "over_2_5": 1.7,
-        "under_2_5": 2.1
-      },
-      "odds_source": null,
-      "bookmakers": 0,
-      "fair_odds": {
-        "home": 5.86,
-        "draw": 4.93,
-        "away": 1.6,
-        "over_2_5": 1.91,
-        "under_2_5": 2.1
-      },
-      "value_bets": [
-        {
-          "market": "home",
-          "label": "Victoire domicile",
-          "model_probability": 17.05,
-          "fair_odds": 5.86,
-          "book_odds": 6.25,
-          "ev_percent": 6.58,
-          "qualifies": false
-        },
-        {
-          "market": "under_2_5",
-          "label": "Under 2.5 buts",
-          "model_probability": 47.56,
-          "fair_odds": 2.1,
-          "book_odds": 2.1,
-          "ev_percent": -0.13,
-          "qualifies": false
-        },
-        {
-          "market": "away",
-          "label": "Victoire extérieur",
-          "model_probability": 62.66,
-          "fair_odds": 1.6,
-          "book_odds": 1.45,
-          "ev_percent": -9.14,
-          "qualifies": false
-        },
-        {
-          "market": "over_2_5",
-          "label": "Over 2.5 buts",
-          "model_probability": 52.44,
-          "fair_odds": 1.91,
-          "book_odds": 1.7,
-          "ev_percent": -10.85,
-          "qualifies": false
-        },
-        {
-          "market": "draw",
-          "label": "Match nul",
-          "model_probability": 20.28,
-          "fair_odds": 4.93,
-          "book_odds": 4.33,
-          "ev_percent": -12.17,
-          "qualifies": false
-        }
-      ],
-      "best_value": null,
-      "is_value_bet": false,
-      "value_threshold": 5.0
-    },
     {
       "id": "m_11f5a5c6c21",
       "league_code": "E1",
@@ -148,7 +37,7 @@
       "probabilities": {
         "home": 49.54,
         "draw": 26.1,
-        "away": 24.37
+        "away": 24.36
       },
       "over_2_5": 51.61,
       "under_2_5": 48.39,
@@ -207,7 +96,7 @@
         "away": 1164.0
       },
       "lambdas": {
-        "home": 2.504,
+        "home": 2.503,
         "away": 0.851
       },
       "probabilities": {
@@ -273,17 +162,17 @@
       },
       "lambdas": {
         "home": 1.73,
-        "away": 1.686
+        "away": 1.687
       },
       "probabilities": {
         "home": 39.8,
         "draw": 24.01,
         "away": 36.19
       },
-      "over_2_5": 65.34,
-      "under_2_5": 34.66,
-      "btts_yes": 67.83,
-      "btts_no": 32.17,
+      "over_2_5": 65.35,
+      "under_2_5": 34.65,
+      "btts_yes": 67.84,
+      "btts_no": 32.16,
       "top_scores": [
         {
           "score": "1-1",
@@ -312,7 +201,7 @@
         "draw": 4.16,
         "away": 2.76,
         "over_2_5": 1.53,
-        "under_2_5": 2.88
+        "under_2_5": 2.89
       },
       "value_bets": [],
       "best_value": null,
@@ -341,14 +230,14 @@
         "away": 0.625
       },
       "probabilities": {
-        "home": 74.59,
+        "home": 74.58,
         "draw": 13.89,
         "away": 11.53
       },
       "over_2_5": 70.07,
       "under_2_5": 29.93,
-      "btts_yes": 45.01,
-      "btts_no": 54.99,
+      "btts_yes": 45.03,
+      "btts_no": 54.97,
       "top_scores": [
         {
           "score": "3-0",
@@ -402,18 +291,18 @@
         "away": 1376.9
       },
       "lambdas": {
-        "home": 2.45,
-        "away": 1.238
+        "home": 2.451,
+        "away": 1.237
       },
       "probabilities": {
-        "home": 57.76,
+        "home": 57.79,
         "draw": 20.66,
-        "away": 21.57
+        "away": 21.55
       },
       "over_2_5": 68.87,
       "under_2_5": 31.13,
-      "btts_yes": 65.5,
-      "btts_no": 34.5,
+      "btts_yes": 65.48,
+      "btts_no": 34.52,
       "top_scores": [
         {
           "score": "2-1",
@@ -467,18 +356,18 @@
         "away": 1533.2
       },
       "lambdas": {
-        "home": 3.159,
-        "away": 1.188
+        "home": 3.16,
+        "away": 1.189
       },
       "probabilities": {
         "home": 66.53,
         "draw": 16.84,
         "away": 16.63
       },
-      "over_2_5": 75.74,
-      "under_2_5": 24.26,
-      "btts_yes": 66.91,
-      "btts_no": 33.09,
+      "over_2_5": 75.75,
+      "under_2_5": 24.25,
+      "btts_yes": 66.93,
+      "btts_no": 33.07,
       "top_scores": [
         {
           "score": "3-1",
@@ -490,7 +379,7 @@
         },
         {
           "score": "3-0",
-          "probability": 7.1
+          "probability": 7.09
         }
       ],
       "odds": {
@@ -532,18 +421,18 @@
         "away": 1621.1
       },
       "lambdas": {
-        "home": 1.994,
+        "home": 1.995,
         "away": 1.638
       },
       "probabilities": {
-        "home": 44.83,
-        "draw": 23.13,
-        "away": 32.05
+        "home": 44.84,
+        "draw": 23.12,
+        "away": 32.04
       },
-      "over_2_5": 68.26,
-      "under_2_5": 31.74,
-      "btts_yes": 70.27,
-      "btts_no": 29.73,
+      "over_2_5": 68.27,
+      "under_2_5": 31.73,
+      "btts_yes": 70.28,
+      "btts_no": 29.72,
       "top_scores": [
         {
           "score": "1-1",
@@ -571,7 +460,7 @@
         "home": 2.23,
         "draw": 4.32,
         "away": 3.12,
-        "over_2_5": 1.47,
+        "over_2_5": 1.46,
         "under_2_5": 3.15
       },
       "value_bets": [],
@@ -605,8 +494,8 @@
         "draw": 23.45,
         "away": 42.31
       },
-      "over_2_5": 66.81,
-      "under_2_5": 33.19,
+      "over_2_5": 66.82,
+      "under_2_5": 33.18,
       "btts_yes": 68.81,
       "btts_no": 31.19,
       "top_scores": [
@@ -662,12 +551,12 @@
         "away": 1477.2
       },
       "lambdas": {
-        "home": 2.046,
-        "away": 1.377
+        "home": 2.047,
+        "away": 1.376
       },
       "probabilities": {
-        "home": 49.63,
-        "draw": 23.1,
+        "home": 49.64,
+        "draw": 23.09,
         "away": 27.27
       },
       "over_2_5": 65.4,
@@ -735,10 +624,10 @@
         "draw": 22.31,
         "away": 51.83
       },
-      "over_2_5": 64.77,
-      "under_2_5": 35.23,
-      "btts_yes": 63.02,
-      "btts_no": 36.98,
+      "over_2_5": 64.78,
+      "under_2_5": 35.22,
+      "btts_yes": 63.03,
+      "btts_no": 36.97,
       "top_scores": [
         {
           "score": "1-1",
@@ -792,18 +681,18 @@
         "away": 1461.4
       },
       "lambdas": {
-        "home": 2.349,
-        "away": 1.322
+        "home": 2.35,
+        "away": 1.324
       },
       "probabilities": {
-        "home": 55.04,
+        "home": 55.03,
         "draw": 21.38,
-        "away": 23.58
+        "away": 23.59
       },
-      "over_2_5": 68.7,
-      "under_2_5": 31.3,
-      "btts_yes": 66.99,
-      "btts_no": 33.01,
+      "over_2_5": 68.73,
+      "under_2_5": 31.27,
+      "btts_yes": 67.03,
+      "btts_no": 32.97,
       "top_scores": [
         {
           "score": "2-1",
@@ -811,7 +700,7 @@
         },
         {
           "score": "1-1",
-          "probability": 8.78
+          "probability": 8.77
         },
         {
           "score": "3-1",
@@ -832,7 +721,7 @@
         "draw": 4.68,
         "away": 4.24,
         "over_2_5": 1.46,
-        "under_2_5": 3.19
+        "under_2_5": 3.2
       },
       "value_bets": [],
       "best_value": null,
@@ -987,7 +876,7 @@
         "away": 1475.9
       },
       "lambdas": {
-        "home": 1.704,
+        "home": 1.703,
         "away": 0.945
       },
       "probabilities": {
@@ -1010,7 +899,7 @@
         },
         {
           "score": "2-0",
-          "probability": 10.29
+          "probability": 10.28
         }
       ],
       "odds": {
@@ -1117,18 +1006,18 @@
         "away": 1661.9
       },
       "lambdas": {
-        "home": 2.566,
+        "home": 2.567,
         "away": 0.665
       },
       "probabilities": {
-        "home": 68.32,
+        "home": 68.33,
         "draw": 18.29,
-        "away": 13.39
+        "away": 13.38
       },
       "over_2_5": 60.34,
       "under_2_5": 39.66,
-      "btts_yes": 45.58,
-      "btts_no": 54.42,
+      "btts_yes": 45.56,
+      "btts_no": 54.44,
       "top_scores": [
         {
           "score": "2-0",
@@ -1136,7 +1025,7 @@
         },
         {
           "score": "3-0",
-          "probability": 11.33
+          "probability": 11.34
         },
         {
           "score": "1-0",
@@ -1186,18 +1075,18 @@
         "away": 1.023
       },
       "probabilities": {
-        "home": 47.94,
+        "home": 47.93,
         "draw": 26.71,
-        "away": 25.35
+        "away": 25.36
       },
-      "over_2_5": 50.51,
-      "under_2_5": 49.49,
-      "btts_yes": 52.5,
-      "btts_no": 47.5,
+      "over_2_5": 50.5,
+      "under_2_5": 49.5,
+      "btts_yes": 52.49,
+      "btts_no": 47.51,
       "top_scores": [
         {
           "score": "1-1",
-          "probability": 13.0
+          "probability": 13.01
         },
         {
           "score": "1-0",
@@ -1247,22 +1136,22 @@
         "away": 1378.5
       },
       "lambdas": {
-        "home": 2.783,
+        "home": 2.782,
         "away": 0.72
       },
       "probabilities": {
-        "home": 69.66,
-        "draw": 17.21,
+        "home": 69.65,
+        "draw": 17.22,
         "away": 13.13
       },
-      "over_2_5": 64.17,
-      "under_2_5": 35.83,
-      "btts_yes": 48.76,
-      "btts_no": 51.24,
+      "over_2_5": 64.16,
+      "under_2_5": 35.84,
+      "btts_yes": 48.75,
+      "btts_no": 51.25,
       "top_scores": [
         {
           "score": "2-0",
-          "probability": 11.96
+          "probability": 11.97
         },
         {
           "score": "3-0",
@@ -1312,7 +1201,7 @@
         "away": 1488.1
       },
       "lambdas": {
-        "home": 2.941,
+        "home": 2.94,
         "away": 0.636
       },
       "probabilities": {
@@ -1320,10 +1209,10 @@
         "draw": 15.83,
         "away": 11.86
       },
-      "over_2_5": 65.06,
-      "under_2_5": 34.94,
-      "btts_yes": 45.13,
-      "btts_no": 54.87,
+      "over_2_5": 65.05,
+      "under_2_5": 34.95,
+      "btts_yes": 45.12,
+      "btts_no": 54.88,
       "top_scores": [
         {
           "score": "2-0",
@@ -1448,7 +1337,7 @@
       "probabilities": {
         "home": 39.2,
         "draw": 26.4,
-        "away": 34.41
+        "away": 34.4
       },
       "over_2_5": 55.59,
       "under_2_5": 44.41,
@@ -1572,18 +1461,18 @@
         "away": 1357.1
       },
       "lambdas": {
-        "home": 1.941,
-        "away": 0.747
+        "home": 1.942,
+        "away": 0.748
       },
       "probabilities": {
         "home": 59.07,
         "draw": 23.83,
         "away": 17.1
       },
-      "over_2_5": 49.98,
-      "under_2_5": 50.02,
-      "btts_yes": 46.12,
-      "btts_no": 53.88,
+      "over_2_5": 49.99,
+      "under_2_5": 50.01,
+      "btts_yes": 46.13,
+      "btts_no": 53.87,
       "top_scores": [
         {
           "score": "2-0",
@@ -1595,7 +1484,7 @@
         },
         {
           "score": "1-1",
-          "probability": 10.91
+          "probability": 10.9
         }
       ],
       "odds": {
@@ -1637,18 +1526,18 @@
         "away": 1557.0
       },
       "lambdas": {
-        "home": 1.625,
-        "away": 1.621
+        "home": 1.624,
+        "away": 1.62
       },
       "probabilities": {
-        "home": 39.22,
+        "home": 39.21,
         "draw": 25.36,
-        "away": 35.42
+        "away": 35.43
       },
-      "over_2_5": 59.34,
-      "under_2_5": 40.66,
-      "btts_yes": 65.3,
-      "btts_no": 34.7,
+      "over_2_5": 59.33,
+      "under_2_5": 40.67,
+      "btts_yes": 65.29,
+      "btts_no": 34.71,
       "top_scores": [
         {
           "score": "1-1",
@@ -1702,16 +1591,16 @@
         "away": 1323.1
       },
       "lambdas": {
-        "home": 2.339,
+        "home": 2.34,
         "away": 0.932
       },
       "probabilities": {
-        "home": 61.61,
+        "home": 61.62,
         "draw": 21.27,
         "away": 17.12
       },
-      "over_2_5": 59.63,
-      "under_2_5": 40.37,
+      "over_2_5": 59.64,
+      "under_2_5": 40.36,
       "btts_yes": 55.58,
       "btts_no": 44.42,
       "top_scores": [
@@ -1772,17 +1661,17 @@
       },
       "probabilities": {
         "home": 34.48,
-        "draw": 24.78,
+        "draw": 24.79,
         "away": 40.74
       },
-      "over_2_5": 60.86,
-      "under_2_5": 39.14,
-      "btts_yes": 66.33,
-      "btts_no": 33.67,
+      "over_2_5": 60.84,
+      "under_2_5": 39.16,
+      "btts_yes": 66.32,
+      "btts_no": 33.68,
       "top_scores": [
         {
           "score": "1-1",
-          "probability": 10.76
+          "probability": 10.77
         },
         {
           "score": "1-2",
@@ -1832,18 +1721,18 @@
         "away": 1489.9
       },
       "lambdas": {
-        "home": 2.601,
+        "home": 2.602,
         "away": 0.676
       },
       "probabilities": {
         "home": 68.99,
-        "draw": 18.31,
-        "away": 12.71
+        "draw": 18.3,
+        "away": 12.7
       },
-      "over_2_5": 59.59,
-      "under_2_5": 40.41,
-      "btts_yes": 46.18,
-      "btts_no": 53.82,
+      "over_2_5": 59.6,
+      "under_2_5": 40.4,
+      "btts_yes": 46.19,
+      "btts_no": 53.81,
       "top_scores": [
         {
           "score": "2-0",
@@ -1872,7 +1761,7 @@
         "draw": 5.46,
         "away": 7.87,
         "over_2_5": 1.68,
-        "under_2_5": 2.47
+        "under_2_5": 2.48
       },
       "value_bets": [],
       "best_value": null,
@@ -1901,14 +1790,14 @@
         "away": 1.601
       },
       "probabilities": {
-        "home": 32.37,
-        "draw": 26.65,
-        "away": 40.98
+        "home": 32.36,
+        "draw": 26.64,
+        "away": 41.0
       },
-      "over_2_5": 52.51,
-      "under_2_5": 47.49,
-      "btts_yes": 57.56,
-      "btts_no": 42.44,
+      "over_2_5": 52.53,
+      "under_2_5": 47.47,
+      "btts_yes": 57.57,
+      "btts_no": 42.43,
       "top_scores": [
         {
           "score": "1-1",
@@ -1968,7 +1857,7 @@
       "probabilities": {
         "home": 51.19,
         "draw": 26.24,
-        "away": 22.57
+        "away": 22.58
       },
       "over_2_5": 49.44,
       "under_2_5": 50.56,
@@ -2028,17 +1917,17 @@
       },
       "lambdas": {
         "home": 1.84,
-        "away": 1.141
+        "away": 1.142
       },
       "probabilities": {
-        "home": 50.39,
+        "home": 50.38,
         "draw": 25.17,
-        "away": 24.44
+        "away": 24.45
       },
       "over_2_5": 55.11,
       "under_2_5": 44.89,
-      "btts_yes": 58.25,
-      "btts_no": 41.75,
+      "btts_yes": 58.26,
+      "btts_no": 41.74,
       "top_scores": [
         {
           "score": "1-1",
@@ -2046,7 +1935,7 @@
         },
         {
           "score": "2-1",
-          "probability": 9.83
+          "probability": 9.82
         },
         {
           "score": "2-0",
@@ -2098,16 +1987,16 @@
       "probabilities": {
         "home": 49.19,
         "draw": 25.33,
-        "away": 25.48
+        "away": 25.47
       },
-      "over_2_5": 55.38,
-      "under_2_5": 44.62,
-      "btts_yes": 59.08,
-      "btts_no": 40.92,
+      "over_2_5": 55.39,
+      "under_2_5": 44.61,
+      "btts_yes": 59.09,
+      "btts_no": 40.91,
       "top_scores": [
         {
           "score": "1-1",
-          "probability": 11.82
+          "probability": 11.81
         },
         {
           "score": "2-1",
@@ -2157,7 +2046,7 @@
         "away": 1435.1
       },
       "lambdas": {
-        "home": 2.628,
+        "home": 2.629,
         "away": 0.819
       },
       "probabilities": {
@@ -2165,8 +2054,8 @@
         "draw": 18.87,
         "away": 14.14
       },
-      "over_2_5": 62.07,
-      "under_2_5": 37.93,
+      "over_2_5": 62.08,
+      "under_2_5": 37.92,
       "btts_yes": 52.55,
       "btts_no": 47.45,
       "top_scores": [
@@ -2226,14 +2115,14 @@
         "away": 1.957
       },
       "probabilities": {
-        "home": 29.41,
+        "home": 29.42,
         "draw": 23.98,
         "away": 46.61
       },
       "over_2_5": 62.32,
       "under_2_5": 37.68,
-      "btts_yes": 63.3,
-      "btts_no": 36.7,
+      "btts_yes": 63.31,
+      "btts_no": 36.69,
       "top_scores": [
         {
           "score": "1-1",
@@ -2245,7 +2134,7 @@
         },
         {
           "score": "0-2",
-          "probability": 7.41
+          "probability": 7.4
         }
       ],
       "odds": {
@@ -2288,17 +2177,17 @@
       },
       "lambdas": {
         "home": 1.765,
-        "away": 1.31
+        "away": 1.311
       },
       "probabilities": {
-        "home": 46.17,
-        "draw": 25.1,
-        "away": 28.74
+        "home": 46.16,
+        "draw": 25.09,
+        "away": 28.75
       },
-      "over_2_5": 59.49,
-      "under_2_5": 40.51,
-      "btts_yes": 61.49,
-      "btts_no": 38.51,
+      "over_2_5": 59.51,
+      "under_2_5": 40.49,
+      "btts_yes": 61.5,
+      "btts_no": 38.5,
       "top_scores": [
         {
           "score": "1-1",
@@ -2310,7 +2199,7 @@
         },
         {
           "score": "1-0",
-          "probability": 7.35
+          "probability": 7.34
         }
       ],
       "odds": {
@@ -2324,7 +2213,7 @@
       "bookmakers": 0,
       "fair_odds": {
         "home": 2.17,
-        "draw": 3.98,
+        "draw": 3.99,
         "away": 3.48,
         "over_2_5": 1.68,
         "under_2_5": 2.47
@@ -2352,13 +2241,13 @@
         "away": 1739.1
       },
       "lambdas": {
-        "home": 1.584,
+        "home": 1.585,
         "away": 1.522
       },
       "probabilities": {
         "home": 39.77,
         "draw": 25.45,
-        "away": 34.78
+        "away": 34.77
       },
       "over_2_5": 60.01,
       "under_2_5": 39.99,
@@ -2422,17 +2311,17 @@
       },
       "probabilities": {
         "home": 39.53,
-        "draw": 27.84,
+        "draw": 27.85,
         "away": 32.63
       },
-      "over_2_5": 47.89,
-      "under_2_5": 52.11,
-      "btts_yes": 53.5,
-      "btts_no": 46.5,
+      "over_2_5": 47.88,
+      "under_2_5": 52.12,
+      "btts_yes": 53.49,
+      "btts_no": 46.51,
       "top_scores": [
         {
           "score": "1-1",
-          "probability": 13.84
+          "probability": 13.85
         },
         {
           "score": "1-0",
@@ -2455,7 +2344,7 @@
       "fair_odds": {
         "home": 2.53,
         "draw": 3.59,
-        "away": 3.07,
+        "away": 3.06,
         "over_2_5": 2.09,
         "under_2_5": 1.92
       },
@@ -2555,8 +2444,8 @@
         "draw": 26.9,
         "away": 24.73
       },
-      "over_2_5": 47.09,
-      "under_2_5": 52.91,
+      "over_2_5": 47.08,
+      "under_2_5": 52.92,
       "btts_yes": 49.9,
       "btts_no": 50.1,
       "top_scores": [
@@ -2613,17 +2502,17 @@
       },
       "lambdas": {
         "home": 1.679,
-        "away": 2.123
+        "away": 2.122
       },
       "probabilities": {
         "home": 33.1,
-        "draw": 22.96,
-        "away": 43.94
+        "draw": 22.97,
+        "away": 43.93
       },
-      "over_2_5": 66.89,
-      "under_2_5": 33.11,
-      "btts_yes": 72.2,
-      "btts_no": 27.8,
+      "over_2_5": 66.88,
+      "under_2_5": 33.12,
+      "btts_yes": 72.19,
+      "btts_no": 27.81,
       "top_scores": [
         {
           "score": "1-1",
@@ -2651,7 +2540,7 @@
         "home": 3.02,
         "draw": 4.35,
         "away": 2.28,
-        "over_2_5": 1.49,
+        "over_2_5": 1.5,
         "under_2_5": 3.02
       },
       "value_bets": [],
@@ -2678,15 +2567,15 @@
       },
       "lambdas": {
         "home": 1.311,
-        "away": 1.474
+        "away": 1.473
       },
       "probabilities": {
-        "home": 34.83,
+        "home": 34.84,
         "draw": 26.8,
-        "away": 38.37
+        "away": 38.36
       },
-      "over_2_5": 51.72,
-      "under_2_5": 48.28,
+      "over_2_5": 51.73,
+      "under_2_5": 48.27,
       "btts_yes": 57.43,
       "btts_no": 42.57,
       "top_scores": [
@@ -2750,14 +2639,14 @@
         "draw": 26.36,
         "away": 38.88
       },
-      "over_2_5": 53.38,
-      "under_2_5": 46.62,
-      "btts_yes": 59.08,
-      "btts_no": 40.92,
+      "over_2_5": 53.37,
+      "under_2_5": 46.63,
+      "btts_yes": 59.07,
+      "btts_no": 40.93,
       "top_scores": [
         {
           "score": "1-1",
-          "probability": 12.76
+          "probability": 12.77
         },
         {
           "score": "1-2",
@@ -2807,22 +2696,22 @@
         "away": 1342.3
       },
       "lambdas": {
-        "home": 1.529,
+        "home": 1.528,
         "away": 1.021
       },
       "probabilities": {
-        "home": 46.05,
+        "home": 46.04,
         "draw": 27.26,
-        "away": 26.69
+        "away": 26.7
       },
-      "over_2_5": 47.41,
-      "under_2_5": 52.59,
+      "over_2_5": 47.4,
+      "under_2_5": 52.6,
       "btts_yes": 51.3,
       "btts_no": 48.7,
       "top_scores": [
         {
           "score": "1-1",
-          "probability": 13.42
+          "probability": 13.43
         },
         {
           "score": "1-0",
@@ -2945,10 +2834,10 @@
         "draw": 26.79,
         "away": 27.23
       },
-      "over_2_5": 49.32,
-      "under_2_5": 50.68,
-      "btts_yes": 53.45,
-      "btts_no": 46.55,
+      "over_2_5": 49.31,
+      "under_2_5": 50.69,
+      "btts_yes": 53.44,
+      "btts_no": 46.56,
       "top_scores": [
         {
           "score": "1-1",
@@ -2956,7 +2845,7 @@
         },
         {
           "score": "1-0",
-          "probability": 10.0
+          "probability": 10.01
         },
         {
           "score": "2-1",
@@ -2973,7 +2862,7 @@
       "odds_source": "openfootball",
       "bookmakers": 0,
       "fair_odds": {
-        "home": 2.18,
+        "home": 2.17,
         "draw": 3.73,
         "away": 3.67,
         "over_2_5": 2.03,
@@ -3003,17 +2892,17 @@
       },
       "lambdas": {
         "home": 1.619,
-        "away": 1.397
+        "away": 1.398
       },
       "probabilities": {
         "home": 41.64,
         "draw": 25.75,
         "away": 32.61
       },
-      "over_2_5": 55.71,
-      "under_2_5": 44.29,
-      "btts_yes": 61.37,
-      "btts_no": 38.63,
+      "over_2_5": 55.72,
+      "under_2_5": 44.28,
+      "btts_yes": 61.38,
+      "btts_no": 38.62,
       "top_scores": [
         {
           "score": "1-1",
@@ -3041,7 +2930,7 @@
         "home": 2.4,
         "draw": 3.88,
         "away": 3.07,
-        "over_2_5": 1.8,
+        "over_2_5": 1.79,
         "under_2_5": 2.26
       },
       "value_bets": [],
@@ -3067,18 +2956,18 @@
         "away": 1397.7
       },
       "lambdas": {
-        "home": 2.885,
+        "home": 2.884,
         "away": 0.898
       },
       "probabilities": {
-        "home": 68.3,
-        "draw": 17.32,
-        "away": 14.38
+        "home": 68.29,
+        "draw": 17.33,
+        "away": 14.39
       },
       "over_2_5": 69.17,
       "under_2_5": 30.83,
-      "btts_yes": 56.47,
-      "btts_no": 43.53,
+      "btts_yes": 56.49,
+      "btts_no": 43.51,
       "top_scores": [
         {
           "score": "2-0",
@@ -3086,11 +2975,11 @@
         },
         {
           "score": "3-0",
-          "probability": 9.38
+          "probability": 9.37
         },
         {
           "score": "2-1",
-          "probability": 8.75
+          "probability": 8.76
         }
       ],
       "odds": {
@@ -3136,14 +3025,14 @@
         "away": 1.627
       },
       "probabilities": {
-        "home": 40.0,
+        "home": 40.01,
         "draw": 24.72,
         "away": 35.27
       },
-      "over_2_5": 63.14,
-      "under_2_5": 36.86,
-      "btts_yes": 66.26,
-      "btts_no": 33.74,
+      "over_2_5": 63.16,
+      "under_2_5": 36.84,
+      "btts_yes": 66.27,
+      "btts_no": 33.73,
       "top_scores": [
         {
           "score": "1-1",
@@ -3169,7 +3058,7 @@
       "bookmakers": 0,
       "fair_odds": {
         "home": 2.5,
-        "draw": 4.04,
+        "draw": 4.05,
         "away": 2.84,
         "over_2_5": 1.58,
         "under_2_5": 2.71
@@ -3205,10 +3094,10 @@
         "draw": 24.48,
         "away": 31.91
       },
-      "over_2_5": 63.48,
-      "under_2_5": 36.52,
-      "btts_yes": 66.24,
-      "btts_no": 33.76,
+      "over_2_5": 63.49,
+      "under_2_5": 36.51,
+      "btts_yes": 66.25,
+      "btts_no": 33.75,
       "top_scores": [
         {
           "score": "1-1",
@@ -3234,7 +3123,7 @@
       "bookmakers": 0,
       "fair_odds": {
         "home": 2.29,
-        "draw": 4.08,
+        "draw": 4.09,
         "away": 3.13,
         "over_2_5": 1.58,
         "under_2_5": 2.74
@@ -3263,17 +3152,17 @@
       },
       "lambdas": {
         "home": 1.096,
-        "away": 2.375
+        "away": 2.376
       },
       "probabilities": {
         "home": 22.64,
-        "draw": 21.13,
-        "away": 56.23
+        "draw": 21.12,
+        "away": 56.24
       },
-      "over_2_5": 65.36,
-      "under_2_5": 34.64,
-      "btts_yes": 61.11,
-      "btts_no": 38.89,
+      "over_2_5": 65.37,
+      "under_2_5": 34.63,
+      "btts_yes": 61.12,
+      "btts_no": 38.88,
       "top_scores": [
         {
           "score": "1-2",
@@ -3281,7 +3170,7 @@
         },
         {
           "score": "1-1",
-          "probability": 9.0
+          "probability": 8.99
         },
         {
           "score": "0-2",
@@ -3342,11 +3231,11 @@
       "top_scores": [
         {
           "score": "3-0",
-          "probability": 11.52
+          "probability": 11.51
         },
         {
           "score": "2-0",
-          "probability": 10.8
+          "probability": 10.79
         },
         {
           "score": "4-0",
@@ -3462,11 +3351,11 @@
       },
       "probabilities": {
         "home": 67.34,
-        "draw": 17.98,
+        "draw": 17.99,
         "away": 14.68
       },
-      "over_2_5": 64.11,
-      "under_2_5": 35.89,
+      "over_2_5": 64.1,
+      "under_2_5": 35.9,
       "btts_yes": 53.25,
       "btts_no": 46.75,
       "top_scores": [
@@ -3476,7 +3365,7 @@
         },
         {
           "score": "3-0",
-          "probability": 9.86
+          "probability": 9.85
         },
         {
           "score": "2-1",
@@ -3523,21 +3412,21 @@
       },
       "lambdas": {
         "home": 3.2,
-        "away": 0.573
+        "away": 0.572
       },
       "probabilities": {
         "home": 75.15,
         "draw": 13.95,
-        "away": 10.91
+        "away": 10.9
       },
       "over_2_5": 66.69,
       "under_2_5": 33.31,
-      "btts_yes": 42.27,
-      "btts_no": 57.73,
+      "btts_yes": 42.26,
+      "btts_no": 57.74,
       "top_scores": [
         {
           "score": "3-0",
-          "probability": 13.17
+          "probability": 13.18
         },
         {
           "score": "2-0",
@@ -3591,14 +3480,14 @@
         "away": 1.018
       },
       "probabilities": {
-        "home": 39.8,
+        "home": 39.81,
         "draw": 29.82,
-        "away": 30.38
+        "away": 30.37
       },
-      "over_2_5": 41.85,
-      "under_2_5": 58.15,
-      "btts_yes": 46.13,
-      "btts_no": 53.87,
+      "over_2_5": 41.84,
+      "under_2_5": 58.16,
+      "btts_yes": 46.11,
+      "btts_no": 53.89,
       "top_scores": [
         {
           "score": "1-1",
@@ -3606,7 +3495,7 @@
         },
         {
           "score": "0-0",
-          "probability": 11.86
+          "probability": 11.87
         },
         {
           "score": "1-0",
@@ -3662,8 +3551,8 @@
       },
       "over_2_5": 46.94,
       "under_2_5": 53.06,
-      "btts_yes": 38.17,
-      "btts_no": 61.83,
+      "btts_yes": 38.16,
+      "btts_no": 61.84,
       "top_scores": [
         {
           "score": "0-2",
@@ -3717,11 +3606,11 @@
         "away": 1536.1
       },
       "lambdas": {
-        "home": 1.222,
+        "home": 1.223,
         "away": 1.202
       },
       "probabilities": {
-        "home": 37.23,
+        "home": 37.24,
         "draw": 28.71,
         "away": 34.06
       },
@@ -3792,8 +3681,8 @@
       },
       "over_2_5": 37.6,
       "under_2_5": 62.4,
-      "btts_yes": 40.64,
-      "btts_no": 59.36,
+      "btts_yes": 40.65,
+      "btts_no": 59.35,
       "top_scores": [
         {
           "score": "0-0",
@@ -3851,7 +3740,7 @@
         "away": 0.931
       },
       "probabilities": {
-        "home": 42.5,
+        "home": 42.49,
         "draw": 29.74,
         "away": 27.77
       },
@@ -3912,16 +3801,16 @@
         "away": 1302.7
       },
       "lambdas": {
-        "home": 2.099,
+        "home": 2.098,
         "away": 0.822
       },
       "probabilities": {
-        "home": 59.7,
-        "draw": 22.32,
-        "away": 17.97
+        "home": 59.69,
+        "draw": 22.33,
+        "away": 17.98
       },
-      "over_2_5": 54.79,
-      "under_2_5": 45.21,
+      "over_2_5": 54.78,
+      "under_2_5": 45.22,
       "btts_yes": 50.13,
       "btts_no": 49.87,
       "top_scores": [
@@ -3977,18 +3866,18 @@
         "away": 1692.0
       },
       "lambdas": {
-        "home": 1.741,
-        "away": 1.331
+        "home": 1.74,
+        "away": 1.33
       },
       "probabilities": {
         "home": 46.05,
         "draw": 25.09,
         "away": 28.86
       },
-      "over_2_5": 57.01,
-      "under_2_5": 42.99,
-      "btts_yes": 61.63,
-      "btts_no": 38.37,
+      "over_2_5": 57.0,
+      "under_2_5": 43.0,
+      "btts_yes": 61.62,
+      "btts_no": 38.38,
       "top_scores": [
         {
           "score": "1-1",
@@ -4000,7 +3889,7 @@
         },
         {
           "score": "1-0",
-          "probability": 7.27
+          "probability": 7.28
         }
       ],
       "odds": {
@@ -4015,7 +3904,7 @@
       "fair_odds": {
         "home": 2.17,
         "draw": 3.99,
-        "away": 3.47,
+        "away": 3.46,
         "over_2_5": 1.75,
         "under_2_5": 2.33
       },
@@ -4050,10 +3939,10 @@
         "draw": 29.28,
         "away": 29.12
       },
-      "over_2_5": 42.61,
-      "under_2_5": 57.39,
-      "btts_yes": 47.19,
-      "btts_no": 52.81,
+      "over_2_5": 42.6,
+      "under_2_5": 57.4,
+      "btts_yes": 47.18,
+      "btts_no": 52.82,
       "top_scores": [
         {
           "score": "1-1",
@@ -4061,11 +3950,11 @@
         },
         {
           "score": "1-0",
-          "probability": 11.54
+          "probability": 11.55
         },
         {
           "score": "0-0",
-          "probability": 11.23
+          "probability": 11.24
         }
       ],
       "odds": {
@@ -4115,10 +4004,10 @@
         "draw": 23.51,
         "away": 20.91
       },
-      "over_2_5": 55.76,
-      "under_2_5": 44.24,
-      "btts_yes": 55.83,
-      "btts_no": 44.17,
+      "over_2_5": 55.75,
+      "under_2_5": 44.25,
+      "btts_yes": 55.82,
+      "btts_no": 44.18,
       "top_scores": [
         {
           "score": "1-1",
@@ -4172,22 +4061,22 @@
         "away": 1477.5
       },
       "lambdas": {
-        "home": 1.547,
-        "away": 0.961
+        "home": 1.546,
+        "away": 0.96
       },
       "probabilities": {
-        "home": 48.66,
-        "draw": 27.04,
+        "home": 48.65,
+        "draw": 27.05,
         "away": 24.3
       },
-      "over_2_5": 47.01,
-      "under_2_5": 52.99,
-      "btts_yes": 49.79,
-      "btts_no": 50.21,
+      "over_2_5": 47.0,
+      "under_2_5": 53.0,
+      "btts_yes": 49.78,
+      "btts_no": 50.22,
       "top_scores": [
         {
           "score": "1-1",
-          "probability": 13.33
+          "probability": 13.34
         },
         {
           "score": "1-0",
@@ -4243,10 +4132,10 @@
       "probabilities": {
         "home": 27.42,
         "draw": 23.41,
-        "away": 49.17
+        "away": 49.16
       },
-      "over_2_5": 59.12,
-      "under_2_5": 40.88,
+      "over_2_5": 59.11,
+      "under_2_5": 40.89,
       "btts_yes": 61.01,
       "btts_no": 38.99,
       "top_scores": [
@@ -4371,14 +4260,14 @@
         "away": 1.929
       },
       "probabilities": {
-        "home": 28.09,
+        "home": 28.08,
         "draw": 24.04,
         "away": 47.87
       },
-      "over_2_5": 57.34,
-      "under_2_5": 42.66,
-      "btts_yes": 59.71,
-      "btts_no": 40.29,
+      "over_2_5": 57.33,
+      "under_2_5": 42.67,
+      "btts_yes": 59.7,
+      "btts_no": 40.3,
       "top_scores": [
         {
           "score": "1-1",
@@ -4390,7 +4279,7 @@
         },
         {
           "score": "0-2",
-          "probability": 8.47
+          "probability": 8.48
         }
       ],
       "odds": {
@@ -4498,17 +4387,17 @@
       },
       "lambdas": {
         "home": 0.757,
-        "away": 2.633
+        "away": 2.634
       },
       "probabilities": {
         "home": 17.6,
         "draw": 18.01,
-        "away": 64.38
+        "away": 64.39
       },
-      "over_2_5": 61.65,
-      "under_2_5": 38.35,
-      "btts_yes": 49.94,
-      "btts_no": 50.06,
+      "over_2_5": 61.67,
+      "under_2_5": 38.33,
+      "btts_yes": 49.95,
+      "btts_no": 50.05,
       "top_scores": [
         {
           "score": "0-2",
@@ -4577,7 +4466,7 @@
       "top_scores": [
         {
           "score": "2-1",
-          "probability": 9.05
+          "probability": 9.06
         },
         {
           "score": "1-1",
@@ -4605,6 +4494,117 @@
         "under_2_5": 3.14
       },
       "value_bets": [],
+      "best_value": null,
+      "is_value_bet": false,
+      "value_threshold": 5.0
+    },
+    {
+      "id": "m_38e64f98772",
+      "league_code": "G1",
+      "league": "Super League",
+      "league_long": "Super League (Grèce)",
+      "country": "Grèce",
+      "date": "2026-12-23",
+      "time": "17:00",
+      "kickoff": "2026-12-23T16:00:00Z",
+      "kickoff_utc": "2026-12-23T16:00:00Z",
+      "CommenceTimeUTC": null,
+      "home_team": "Atromitos",
+      "away_team": "AEK",
+      "elo": {
+        "home": 1409.0,
+        "away": 1899.0
+      },
+      "lambdas": {
+        "home": 0.92,
+        "away": 3.178
+      },
+      "probabilities": {
+        "home": 16.19,
+        "draw": 15.64,
+        "away": 68.17
+      },
+      "over_2_5": 69.79,
+      "under_2_5": 30.21,
+      "btts_yes": 58.05,
+      "btts_no": 41.95,
+      "top_scores": [
+        {
+          "score": "0-3",
+          "probability": 9.29
+        },
+        {
+          "score": "0-2",
+          "probability": 8.77
+        },
+        {
+          "score": "1-3",
+          "probability": 8.55
+        }
+      ],
+      "odds": {
+        "home": 6.25,
+        "draw": 4.33,
+        "away": 1.45,
+        "over_2_5": 1.7,
+        "under_2_5": 2.1
+      },
+      "odds_source": null,
+      "bookmakers": 0,
+      "fair_odds": {
+        "home": 6.18,
+        "draw": 6.39,
+        "away": 1.47,
+        "over_2_5": 1.43,
+        "under_2_5": 3.31
+      },
+      "value_bets": [
+        {
+          "market": "over_2_5",
+          "label": "Over 2.5 buts",
+          "model_probability": 69.79,
+          "fair_odds": 1.43,
+          "book_odds": 1.7,
+          "ev_percent": 18.64,
+          "qualifies": true
+        },
+        {
+          "market": "home",
+          "label": "Victoire domicile",
+          "model_probability": 16.19,
+          "fair_odds": 6.18,
+          "book_odds": 6.25,
+          "ev_percent": 1.2,
+          "qualifies": false
+        },
+        {
+          "market": "away",
+          "label": "Victoire extérieur",
+          "model_probability": 68.17,
+          "fair_odds": 1.47,
+          "book_odds": 1.45,
+          "ev_percent": -1.16,
+          "qualifies": false
+        },
+        {
+          "market": "draw",
+          "label": "Match nul",
+          "model_probability": 15.64,
+          "fair_odds": 6.39,
+          "book_odds": 4.33,
+          "ev_percent": -32.28,
+          "qualifies": false
+        },
+        {
+          "market": "under_2_5",
+          "label": "Under 2.5 buts",
+          "model_probability": 30.21,
+          "fair_odds": 3.31,
+          "book_odds": 2.1,
+          "ev_percent": -36.55,
+          "qualifies": false
+        }
+      ],
       "best_value": null,
       "is_value_bet": false,
       "value_threshold": 5.0
@@ -4696,12 +4696,12 @@
         "away": 0.99
       },
       "probabilities": {
-        "home": 45.54,
+        "home": 45.55,
         "draw": 28.02,
-        "away": 26.44
+        "away": 26.43
       },
-      "over_2_5": 46.98,
-      "under_2_5": 53.02,
+      "over_2_5": 46.99,
+      "under_2_5": 53.01,
       "btts_yes": 49.54,
       "btts_no": 50.46,
       "top_scores": [
@@ -4715,7 +4715,7 @@
         },
         {
           "score": "0-0",
-          "probability": 9.47
+          "probability": 9.46
         }
       ],
       "odds": {
@@ -4767,8 +4767,8 @@
       },
       "over_2_5": 52.1,
       "under_2_5": 47.9,
-      "btts_yes": 55.08,
-      "btts_no": 44.92,
+      "btts_yes": 55.07,
+      "btts_no": 44.93,
       "top_scores": [
         {
           "score": "1-1",
@@ -4780,7 +4780,7 @@
         },
         {
           "score": "0-1",
-          "probability": 9.43
+          "probability": 9.44
         }
       ],
       "odds": {
@@ -4830,8 +4830,8 @@
         "draw": 26.56,
         "away": 41.18
       },
-      "over_2_5": 53.72,
-      "under_2_5": 46.28,
+      "over_2_5": 53.71,
+      "under_2_5": 46.29,
       "btts_yes": 57.45,
       "btts_no": 42.55,
       "top_scores": [
@@ -4952,18 +4952,18 @@
         "away": 1666.7
       },
       "lambdas": {
-        "home": 1.121,
+        "home": 1.12,
         "away": 1.705
       },
       "probabilities": {
-        "home": 28.73,
+        "home": 28.71,
         "draw": 25.94,
-        "away": 45.33
+        "away": 45.35
       },
-      "over_2_5": 53.86,
-      "under_2_5": 46.14,
-      "btts_yes": 56.23,
-      "btts_no": 43.77,
+      "over_2_5": 53.85,
+      "under_2_5": 46.15,
+      "btts_yes": 56.22,
+      "btts_no": 43.78,
       "top_scores": [
         {
           "score": "1-1",
@@ -5022,13 +5022,13 @@
       },
       "probabilities": {
         "home": 22.8,
-        "draw": 23.0,
+        "draw": 22.99,
         "away": 54.21
       },
       "over_2_5": 58.05,
       "under_2_5": 41.95,
-      "btts_yes": 55.78,
-      "btts_no": 44.22,
+      "btts_yes": 55.77,
+      "btts_no": 44.23,
       "top_scores": [
         {
           "score": "1-1",
@@ -5090,10 +5090,10 @@
         "draw": 24.71,
         "away": 32.02
       },
-      "over_2_5": 61.59,
-      "under_2_5": 38.41,
-      "btts_yes": 67.29,
-      "btts_no": 32.71,
+      "over_2_5": 61.58,
+      "under_2_5": 38.42,
+      "btts_yes": 67.27,
+      "btts_no": 32.73,
       "top_scores": [
         {
           "score": "1-1",
@@ -5101,7 +5101,7 @@
         },
         {
           "score": "2-1",
-          "probability": 8.77
+          "probability": 8.78
         },
         {
           "score": "1-2",
@@ -5285,8 +5285,8 @@
         "draw": 27.82,
         "away": 38.0
       },
-      "over_2_5": 48.95,
-      "under_2_5": 51.05,
+      "over_2_5": 48.94,
+      "under_2_5": 51.06,
       "btts_yes": 54.42,
       "btts_no": 45.58,
       "top_scores": [
@@ -5346,12 +5346,12 @@
         "away": 1.221
       },
       "probabilities": {
-        "home": 55.19,
+        "home": 55.18,
         "draw": 22.72,
-        "away": 22.09
+        "away": 22.1
       },
-      "over_2_5": 62.22,
-      "under_2_5": 37.78,
+      "over_2_5": 62.21,
+      "under_2_5": 37.79,
       "btts_yes": 63.64,
       "btts_no": 36.36,
       "top_scores": [
@@ -5361,7 +5361,7 @@
         },
         {
           "score": "1-1",
-          "probability": 9.59
+          "probability": 9.6
         },
         {
           "score": "2-0",
@@ -5407,16 +5407,16 @@
         "away": 1549.9
       },
       "lambdas": {
-        "home": 2.467,
+        "home": 2.468,
         "away": 0.748
       },
       "probabilities": {
-        "home": 66.3,
-        "draw": 19.61,
-        "away": 14.09
+        "home": 66.32,
+        "draw": 19.6,
+        "away": 14.08
       },
-      "over_2_5": 58.72,
-      "under_2_5": 41.28,
+      "over_2_5": 58.73,
+      "under_2_5": 41.27,
       "btts_yes": 48.97,
       "btts_no": 51.03,
       "top_scores": [
@@ -5537,7 +5537,7 @@
         "away": 1557.5
       },
       "lambdas": {
-        "home": 1.298,
+        "home": 1.299,
         "away": 1.191
       },
       "probabilities": {
@@ -5545,8 +5545,8 @@
         "draw": 28.69,
         "away": 31.94
       },
-      "over_2_5": 46.25,
-      "under_2_5": 53.75,
+      "over_2_5": 46.26,
+      "under_2_5": 53.74,
       "btts_yes": 51.86,
       "btts_no": 48.14,
       "top_scores": [
@@ -5560,7 +5560,7 @@
         },
         {
           "score": "0-0",
-          "probability": 9.13
+          "probability": 9.12
         }
       ],
       "odds": {
@@ -5606,9 +5606,9 @@
         "away": 1.722
       },
       "probabilities": {
-        "home": 39.71,
+        "home": 39.7,
         "draw": 24.65,
-        "away": 35.64
+        "away": 35.65
       },
       "over_2_5": 62.43,
       "under_2_5": 37.57,
@@ -5671,14 +5671,14 @@
         "away": 1.705
       },
       "probabilities": {
-        "home": 28.31,
+        "home": 28.32,
         "draw": 26.18,
         "away": 45.51
       },
       "over_2_5": 51.57,
       "under_2_5": 48.43,
-      "btts_yes": 54.89,
-      "btts_no": 45.11,
+      "btts_yes": 54.9,
+      "btts_no": 45.1,
       "top_scores": [
         {
           "score": "1-1",
@@ -5737,11 +5737,11 @@
       },
       "probabilities": {
         "home": 42.32,
-        "draw": 26.3,
+        "draw": 26.29,
         "away": 31.38
       },
-      "over_2_5": 54.88,
-      "under_2_5": 45.12,
+      "over_2_5": 54.89,
+      "under_2_5": 45.11,
       "btts_yes": 60.53,
       "btts_no": 39.47,
       "top_scores": [
@@ -5803,12 +5803,12 @@
       "probabilities": {
         "home": 24.21,
         "draw": 23.65,
-        "away": 52.13
+        "away": 52.14
       },
-      "over_2_5": 56.29,
-      "under_2_5": 43.71,
-      "btts_yes": 56.41,
-      "btts_no": 43.59,
+      "over_2_5": 56.3,
+      "under_2_5": 43.7,
+      "btts_yes": 56.42,
+      "btts_no": 43.58,
       "top_scores": [
         {
           "score": "1-1",
@@ -5863,21 +5863,21 @@
       },
       "lambdas": {
         "home": 1.045,
-        "away": 1.872
+        "away": 1.871
       },
       "probabilities": {
         "home": 25.71,
-        "draw": 24.73,
-        "away": 49.56
+        "draw": 24.74,
+        "away": 49.55
       },
-      "over_2_5": 55.44,
-      "under_2_5": 44.56,
-      "btts_yes": 55.89,
-      "btts_no": 44.11,
+      "over_2_5": 55.42,
+      "under_2_5": 44.58,
+      "btts_yes": 55.87,
+      "btts_no": 44.13,
       "top_scores": [
         {
           "score": "1-1",
-          "probability": 11.67
+          "probability": 11.68
         },
         {
           "score": "1-2",
@@ -5885,7 +5885,7 @@
         },
         {
           "score": "0-2",
-          "probability": 9.5
+          "probability": 9.51
         }
       ],
       "odds": {
@@ -5935,10 +5935,10 @@
         "draw": 25.72,
         "away": 33.11
       },
-      "over_2_5": 58.1,
-      "under_2_5": 41.9,
-      "btts_yes": 62.47,
-      "btts_no": 37.53,
+      "over_2_5": 58.09,
+      "under_2_5": 41.91,
+      "btts_yes": 62.46,
+      "btts_no": 37.54,
       "top_scores": [
         {
           "score": "1-1",
@@ -5997,13 +5997,13 @@
       },
       "probabilities": {
         "home": 14.48,
-        "draw": 17.04,
-        "away": 68.48
+        "draw": 17.05,
+        "away": 68.47
       },
-      "over_2_5": 59.83,
-      "under_2_5": 40.17,
-      "btts_yes": 40.0,
-      "btts_no": 60.0,
+      "over_2_5": 59.81,
+      "under_2_5": 40.19,
+      "btts_yes": 39.99,
+      "btts_no": 60.01,
       "top_scores": [
         {
           "score": "0-2",
@@ -6057,18 +6057,18 @@
         "away": 1353.9
       },
       "lambdas": {
-        "home": 1.974,
+        "home": 1.973,
         "away": 0.724
       },
       "probabilities": {
         "home": 59.58,
-        "draw": 23.07,
-        "away": 17.34
+        "draw": 23.08,
+        "away": 17.35
       },
       "over_2_5": 50.87,
       "under_2_5": 49.13,
-      "btts_yes": 45.38,
-      "btts_no": 54.62,
+      "btts_yes": 45.39,
+      "btts_no": 54.61,
       "top_scores": [
         {
           "score": "2-0",
@@ -6095,7 +6095,7 @@
       "fair_odds": {
         "home": 1.68,
         "draw": 4.33,
-        "away": 5.77,
+        "away": 5.76,
         "over_2_5": 1.97,
         "under_2_5": 2.04
       },
@@ -6123,12 +6123,12 @@
       },
       "lambdas": {
         "home": 0.766,
-        "away": 1.533
+        "away": 1.532
       },
       "probabilities": {
         "home": 23.95,
         "draw": 27.46,
-        "away": 48.59
+        "away": 48.58
       },
       "over_2_5": 43.28,
       "under_2_5": 56.72,
@@ -6158,7 +6158,7 @@
       "odds_source": "openfootball",
       "bookmakers": 0,
       "fair_odds": {
-        "home": 4.18,
+        "home": 4.17,
         "draw": 3.64,
         "away": 2.06,
         "over_2_5": 2.31,
@@ -6256,7 +6256,7 @@
         "away": 0.626
       },
       "probabilities": {
-        "home": 55.5,
+        "home": 55.51,
         "draw": 26.34,
         "away": 18.15
       },
@@ -6323,10 +6323,10 @@
       "probabilities": {
         "home": 36.98,
         "draw": 27.01,
-        "away": 36.02
+        "away": 36.01
       },
-      "over_2_5": 51.78,
-      "under_2_5": 48.22,
+      "over_2_5": 51.77,
+      "under_2_5": 48.23,
       "btts_yes": 56.88,
       "btts_no": 43.12,
       "top_scores": [
@@ -6382,26 +6382,26 @@
         "away": 1922.6
       },
       "lambdas": {
-        "home": 1.762,
+        "home": 1.761,
         "away": 1.177
       },
       "probabilities": {
-        "home": 47.99,
+        "home": 47.98,
         "draw": 25.29,
         "away": 26.72
       },
-      "over_2_5": 55.14,
-      "under_2_5": 44.86,
-      "btts_yes": 58.33,
-      "btts_no": 41.67,
+      "over_2_5": 55.13,
+      "under_2_5": 44.87,
+      "btts_yes": 58.32,
+      "btts_no": 41.68,
       "top_scores": [
         {
           "score": "1-1",
-          "probability": 12.09
+          "probability": 12.1
         },
         {
           "score": "2-1",
-          "probability": 9.69
+          "probability": 9.68
         },
         {
           "score": "1-0",
@@ -6448,12 +6448,12 @@
       },
       "lambdas": {
         "home": 1.626,
-        "away": 1.044
+        "away": 1.043
       },
       "probabilities": {
         "home": 47.8,
         "draw": 26.41,
-        "away": 25.79
+        "away": 25.78
       },
       "over_2_5": 50.38,
       "under_2_5": 49.62,
@@ -6512,26 +6512,26 @@
         "away": 1639.6
       },
       "lambdas": {
-        "home": 0.72,
+        "home": 0.719,
         "away": 1.919
       },
       "probabilities": {
-        "home": 20.07,
+        "home": 20.06,
         "draw": 23.56,
-        "away": 56.37
+        "away": 56.38
       },
-      "over_2_5": 49.8,
-      "under_2_5": 50.2,
-      "btts_yes": 44.82,
-      "btts_no": 55.18,
+      "over_2_5": 49.78,
+      "under_2_5": 50.22,
+      "btts_yes": 44.8,
+      "btts_no": 55.2,
       "top_scores": [
         {
           "score": "0-2",
-          "probability": 13.23
+          "probability": 13.24
         },
         {
           "score": "0-1",
-          "probability": 12.41
+          "probability": 12.42
         },
         {
           "score": "1-1",
@@ -6578,12 +6578,12 @@
       },
       "lambdas": {
         "home": 1.536,
-        "away": 1.48
+        "away": 1.481
       },
       "probabilities": {
-        "home": 39.2,
+        "home": 39.19,
         "draw": 25.82,
-        "away": 34.97
+        "away": 34.99
       },
       "over_2_5": 56.45,
       "under_2_5": 43.55,
@@ -6646,14 +6646,14 @@
         "away": 1.216
       },
       "probabilities": {
-        "home": 35.81,
+        "home": 35.8,
         "draw": 29.16,
-        "away": 35.03
+        "away": 35.04
       },
-      "over_2_5": 45.59,
-      "under_2_5": 54.41,
-      "btts_yes": 49.72,
-      "btts_no": 50.28,
+      "over_2_5": 45.58,
+      "under_2_5": 54.42,
+      "btts_yes": 49.71,
+      "btts_no": 50.29,
       "top_scores": [
         {
           "score": "1-1",
@@ -6661,7 +6661,7 @@
         },
         {
           "score": "0-0",
-          "probability": 10.16
+          "probability": 10.17
         },
         {
           "score": "0-1",
@@ -6713,7 +6713,7 @@
       "probabilities": {
         "home": 31.11,
         "draw": 26.49,
-        "away": 42.39
+        "away": 42.4
       },
       "over_2_5": 53.4,
       "under_2_5": 46.6,
@@ -6778,7 +6778,7 @@
       "probabilities": {
         "home": 20.48,
         "draw": 22.51,
-        "away": 57.02
+        "away": 57.01
       },
       "over_2_5": 55.76,
       "under_2_5": 44.24,
@@ -6906,18 +6906,18 @@
         "away": 0.752
       },
       "probabilities": {
-        "home": 66.97,
-        "draw": 19.19,
+        "home": 66.98,
+        "draw": 19.18,
         "away": 13.84
       },
-      "over_2_5": 59.72,
-      "under_2_5": 40.28,
+      "over_2_5": 59.73,
+      "under_2_5": 40.27,
       "btts_yes": 49.39,
       "btts_no": 50.61,
       "top_scores": [
         {
           "score": "2-0",
-          "probability": 12.22
+          "probability": 12.21
         },
         {
           "score": "3-0",
@@ -6975,8 +6975,8 @@
         "draw": 26.45,
         "away": 39.6
       },
-      "over_2_5": 53.92,
-      "under_2_5": 46.08,
+      "over_2_5": 53.91,
+      "under_2_5": 46.09,
       "btts_yes": 59.35,
       "btts_no": 40.65,
       "top_scores": [
@@ -7036,7 +7036,7 @@
         "away": 1.241
       },
       "probabilities": {
-        "home": 49.22,
+        "home": 49.23,
         "draw": 24.94,
         "away": 25.84
       },
@@ -7098,17 +7098,17 @@
       },
       "lambdas": {
         "home": 0.706,
-        "away": 2.462
+        "away": 2.464
       },
       "probabilities": {
-        "home": 17.29,
-        "draw": 19.43,
-        "away": 63.28
+        "home": 17.28,
+        "draw": 19.42,
+        "away": 63.3
       },
-      "over_2_5": 57.99,
-      "under_2_5": 42.01,
-      "btts_yes": 47.09,
-      "btts_no": 52.91,
+      "over_2_5": 58.01,
+      "under_2_5": 41.99,
+      "btts_yes": 47.08,
+      "btts_no": 52.92,
       "top_scores": [
         {
           "score": "0-2",
@@ -7120,7 +7120,7 @@
         },
         {
           "score": "0-1",
-          "probability": 9.47
+          "probability": 9.46
         }
       ],
       "odds": {
@@ -7133,7 +7133,7 @@
       "odds_source": "openfootball",
       "bookmakers": 0,
       "fair_odds": {
-        "home": 5.78,
+        "home": 5.79,
         "draw": 5.15,
         "away": 1.58,
         "over_2_5": 1.72,
@@ -7166,22 +7166,22 @@
         "away": 0.731
       },
       "probabilities": {
-        "home": 65.0,
-        "draw": 20.48,
+        "home": 65.01,
+        "draw": 20.47,
         "away": 14.52
       },
-      "over_2_5": 56.43,
-      "under_2_5": 43.57,
-      "btts_yes": 47.67,
-      "btts_no": 52.33,
+      "over_2_5": 56.44,
+      "under_2_5": 43.56,
+      "btts_yes": 47.68,
+      "btts_no": 52.32,
       "top_scores": [
         {
           "score": "2-0",
-          "probability": 12.86
+          "probability": 12.85
         },
         {
           "score": "3-0",
-          "probability": 10.01
+          "probability": 10.02
         },
         {
           "score": "1-0",
@@ -7231,7 +7231,7 @@
         "away": 0.933
       },
       "probabilities": {
-        "home": 59.46,
+        "home": 59.45,
         "draw": 22.38,
         "away": 18.17
       },
@@ -7292,7 +7292,7 @@
         "away": 1402.1
       },
       "lambdas": {
-        "home": 2.757,
+        "home": 2.756,
         "away": 1.235
       },
       "probabilities": {
@@ -7300,10 +7300,10 @@
         "draw": 19.74,
         "away": 18.32
       },
-      "over_2_5": 68.88,
-      "under_2_5": 31.12,
-      "btts_yes": 66.91,
-      "btts_no": 33.09,
+      "over_2_5": 68.87,
+      "under_2_5": 31.13,
+      "btts_yes": 66.89,
+      "btts_no": 33.11,
       "top_scores": [
         {
           "score": "2-1",
@@ -7315,7 +7315,7 @@
         },
         {
           "score": "2-0",
-          "probability": 7.17
+          "probability": 7.18
         }
       ],
       "odds": {
@@ -7365,10 +7365,10 @@
         "draw": 16.0,
         "away": 12.43
       },
-      "over_2_5": 69.46,
-      "under_2_5": 30.54,
-      "btts_yes": 56.31,
-      "btts_no": 43.69,
+      "over_2_5": 69.45,
+      "under_2_5": 30.55,
+      "btts_yes": 56.3,
+      "btts_no": 43.7,
       "top_scores": [
         {
           "score": "3-0",
@@ -7426,12 +7426,12 @@
         "away": 1.184
       },
       "probabilities": {
-        "home": 39.93,
+        "home": 39.92,
         "draw": 28.59,
-        "away": 31.48
+        "away": 31.49
       },
-      "over_2_5": 46.52,
-      "under_2_5": 53.48,
+      "over_2_5": 46.53,
+      "under_2_5": 53.47,
       "btts_yes": 52.09,
       "btts_no": 47.91,
       "top_scores": [
@@ -7458,7 +7458,7 @@
       "odds_source": "openfootball",
       "bookmakers": 0,
       "fair_odds": {
-        "home": 2.5,
+        "home": 2.51,
         "draw": 3.5,
         "away": 3.18,
         "over_2_5": 2.15,
@@ -7487,16 +7487,16 @@
         "away": 1489.9
       },
       "lambdas": {
-        "home": 1.77,
+        "home": 1.771,
         "away": 0.944
       },
       "probabilities": {
-        "home": 52.61,
+        "home": 52.62,
         "draw": 25.67,
         "away": 21.72
       },
-      "over_2_5": 50.44,
-      "under_2_5": 49.56,
+      "over_2_5": 50.45,
+      "under_2_5": 49.55,
       "btts_yes": 51.78,
       "btts_no": 48.22,
       "top_scores": [
@@ -7562,8 +7562,8 @@
       },
       "over_2_5": 65.31,
       "under_2_5": 34.69,
-      "btts_yes": 70.04,
-      "btts_no": 29.96,
+      "btts_yes": 70.03,
+      "btts_no": 29.97,
       "top_scores": [
         {
           "score": "1-1",
@@ -7623,12 +7623,12 @@
       "probabilities": {
         "home": 17.53,
         "draw": 21.64,
-        "away": 60.82
+        "away": 60.83
       },
       "over_2_5": 52.26,
       "under_2_5": 47.74,
-      "btts_yes": 41.89,
-      "btts_no": 58.11,
+      "btts_yes": 41.88,
+      "btts_no": 58.12,
       "top_scores": [
         {
           "score": "0-2",
@@ -7683,17 +7683,17 @@
       },
       "lambdas": {
         "home": 0.984,
-        "away": 2.183
+        "away": 2.182
       },
       "probabilities": {
         "home": 22.13,
-        "draw": 22.34,
-        "away": 55.53
+        "draw": 22.35,
+        "away": 55.52
       },
-      "over_2_5": 59.48,
-      "under_2_5": 40.52,
-      "btts_yes": 56.42,
-      "btts_no": 43.58,
+      "over_2_5": 59.46,
+      "under_2_5": 40.54,
+      "btts_yes": 56.4,
+      "btts_no": 43.6,
       "top_scores": [
         {
           "score": "0-2",
@@ -7719,7 +7719,7 @@
       "bookmakers": 0,
       "fair_odds": {
         "home": 4.52,
-        "draw": 4.48,
+        "draw": 4.47,
         "away": 1.8,
         "over_2_5": 1.68,
         "under_2_5": 2.47
@@ -7818,12 +7818,12 @@
       "probabilities": {
         "home": 52.82,
         "draw": 24.15,
-        "away": 23.04
+        "away": 23.03
       },
-      "over_2_5": 57.5,
-      "under_2_5": 42.5,
-      "btts_yes": 57.8,
-      "btts_no": 42.2,
+      "over_2_5": 57.49,
+      "under_2_5": 42.51,
+      "btts_yes": 57.79,
+      "btts_no": 42.21,
       "top_scores": [
         {
           "score": "1-1",
@@ -7878,17 +7878,17 @@
       },
       "lambdas": {
         "home": 1.025,
-        "away": 1.978
+        "away": 1.977
       },
       "probabilities": {
-        "home": 24.41,
+        "home": 24.42,
         "draw": 23.93,
-        "away": 51.66
+        "away": 51.65
       },
-      "over_2_5": 56.85,
-      "under_2_5": 43.15,
-      "btts_yes": 56.2,
-      "btts_no": 43.8,
+      "over_2_5": 56.84,
+      "under_2_5": 43.16,
+      "btts_yes": 56.19,
+      "btts_no": 43.81,
       "top_scores": [
         {
           "score": "1-1",
@@ -7947,11 +7947,11 @@
       },
       "probabilities": {
         "home": 38.47,
-        "draw": 25.66,
-        "away": 35.87
+        "draw": 25.65,
+        "away": 35.88
       },
-      "over_2_5": 58.67,
-      "under_2_5": 41.33,
+      "over_2_5": 58.68,
+      "under_2_5": 41.32,
       "btts_yes": 63.21,
       "btts_no": 36.79,
       "top_scores": [
@@ -8012,11 +8012,11 @@
       },
       "probabilities": {
         "home": 19.39,
-        "draw": 20.62,
+        "draw": 20.63,
         "away": 59.98
       },
-      "over_2_5": 60.8,
-      "under_2_5": 39.2,
+      "over_2_5": 60.79,
+      "under_2_5": 39.21,
       "btts_yes": 53.84,
       "btts_no": 46.16,
       "top_scores": [
@@ -8073,17 +8073,17 @@
       },
       "lambdas": {
         "home": 1.649,
-        "away": 0.883
+        "away": 0.884
       },
       "probabilities": {
         "home": 51.02,
         "draw": 26.52,
         "away": 22.46
       },
-      "over_2_5": 48.48,
-      "under_2_5": 51.52,
-      "btts_yes": 48.55,
-      "btts_no": 51.45,
+      "over_2_5": 48.49,
+      "under_2_5": 51.51,
+      "btts_yes": 48.56,
+      "btts_no": 51.44,
       "top_scores": [
         {
           "score": "1-1",
@@ -8203,10 +8203,10 @@
       },
       "lambdas": {
         "home": 3.2,
-        "away": 1.184
+        "away": 1.183
       },
       "probabilities": {
-        "home": 67.28,
+        "home": 67.29,
         "draw": 17.39,
         "away": 15.32
       },
@@ -8407,8 +8407,8 @@
       },
       "over_2_5": 48.71,
       "under_2_5": 51.29,
-      "btts_yes": 53.31,
-      "btts_no": 46.69,
+      "btts_yes": 53.32,
+      "btts_no": 46.68,
       "top_scores": [
         {
           "score": "1-1",
@@ -8535,10 +8535,10 @@
         "draw": 24.52,
         "away": 18.06
       },
-      "over_2_5": 49.31,
-      "under_2_5": 50.69,
-      "btts_yes": 46.83,
-      "btts_no": 53.17,
+      "over_2_5": 49.32,
+      "under_2_5": 50.68,
+      "btts_yes": 46.84,
+      "btts_no": 53.16,
       "top_scores": [
         {
           "score": "2-0",
@@ -8546,11 +8546,11 @@
         },
         {
           "score": "1-0",
-          "probability": 11.95
+          "probability": 11.94
         },
         {
           "score": "1-1",
-          "probability": 11.35
+          "probability": 11.36
         }
       ],
       "odds": {
@@ -8592,7 +8592,7 @@
         "away": 1359.9
       },
       "lambdas": {
-        "home": 2.588,
+        "home": 2.589,
         "away": 0.862
       },
       "probabilities": {
@@ -8600,10 +8600,10 @@
         "draw": 19.32,
         "away": 14.82
       },
-      "over_2_5": 62.13,
-      "under_2_5": 37.87,
-      "btts_yes": 54.09,
-      "btts_no": 45.91,
+      "over_2_5": 62.14,
+      "under_2_5": 37.86,
+      "btts_yes": 54.1,
+      "btts_no": 45.9,
       "top_scores": [
         {
           "score": "2-0",
@@ -8661,8 +8661,8 @@
         "away": 0.798
       },
       "probabilities": {
-        "home": 59.18,
-        "draw": 23.4,
+        "home": 59.19,
+        "draw": 23.39,
         "away": 17.42
       },
       "over_2_5": 52.07,
@@ -8727,13 +8727,13 @@
       },
       "probabilities": {
         "home": 54.34,
-        "draw": 22.94,
+        "draw": 22.95,
         "away": 22.72
       },
-      "over_2_5": 62.1,
-      "under_2_5": 37.9,
-      "btts_yes": 63.99,
-      "btts_no": 36.01,
+      "over_2_5": 62.09,
+      "under_2_5": 37.91,
+      "btts_yes": 63.98,
+      "btts_no": 36.02,
       "top_scores": [
         {
           "score": "1-1",
@@ -8788,21 +8788,21 @@
       },
       "lambdas": {
         "home": 1.021,
-        "away": 1.637
+        "away": 1.638
       },
       "probabilities": {
-        "home": 28.11,
+        "home": 28.1,
         "draw": 26.74,
-        "away": 45.14
+        "away": 45.16
       },
-      "over_2_5": 49.43,
-      "under_2_5": 50.57,
-      "btts_yes": 52.68,
-      "btts_no": 47.32,
+      "over_2_5": 49.44,
+      "under_2_5": 50.56,
+      "btts_yes": 52.69,
+      "btts_no": 47.31,
       "top_scores": [
         {
           "score": "1-1",
-          "probability": 12.91
+          "probability": 12.9
         },
         {
           "score": "0-1",
@@ -8825,7 +8825,7 @@
       "fair_odds": {
         "home": 3.56,
         "draw": 3.74,
-        "away": 2.22,
+        "away": 2.21,
         "over_2_5": 2.02,
         "under_2_5": 1.98
       },
@@ -8860,10 +8860,10 @@
         "draw": 23.29,
         "away": 51.4
       },
-      "over_2_5": 59.25,
-      "under_2_5": 40.75,
-      "btts_yes": 60.31,
-      "btts_no": 39.69,
+      "over_2_5": 59.24,
+      "under_2_5": 40.76,
+      "btts_yes": 60.3,
+      "btts_no": 39.7,
       "top_scores": [
         {
           "score": "1-1",
@@ -8925,10 +8925,10 @@
         "draw": 22.37,
         "away": 21.54
       },
-      "over_2_5": 62.58,
-      "under_2_5": 37.42,
-      "btts_yes": 61.55,
-      "btts_no": 38.45,
+      "over_2_5": 62.57,
+      "under_2_5": 37.43,
+      "btts_yes": 61.54,
+      "btts_no": 38.46,
       "top_scores": [
         {
           "score": "2-1",
@@ -8982,18 +8982,18 @@
         "away": 1358.3
       },
       "lambdas": {
-        "home": 2.565,
+        "home": 2.564,
         "away": 0.847
       },
       "probabilities": {
-        "home": 65.35,
+        "home": 65.34,
         "draw": 19.22,
         "away": 15.43
       },
-      "over_2_5": 63.01,
-      "under_2_5": 36.99,
-      "btts_yes": 53.43,
-      "btts_no": 46.57,
+      "over_2_5": 63.0,
+      "under_2_5": 37.0,
+      "btts_yes": 53.42,
+      "btts_no": 46.58,
       "top_scores": [
         {
           "score": "2-0",
@@ -9116,26 +9116,26 @@
         "away": 1.169
       },
       "probabilities": {
-        "home": 37.35,
+        "home": 37.36,
         "draw": 29.2,
-        "away": 33.45
+        "away": 33.44
       },
-      "over_2_5": 45.47,
-      "under_2_5": 54.53,
-      "btts_yes": 49.6,
-      "btts_no": 50.4,
+      "over_2_5": 45.46,
+      "under_2_5": 54.54,
+      "btts_yes": 49.59,
+      "btts_no": 50.41,
       "top_scores": [
         {
           "score": "1-1",
-          "probability": 14.42
+          "probability": 14.43
         },
         {
           "score": "0-0",
-          "probability": 10.22
+          "probability": 10.23
         },
         {
           "score": "1-0",
-          "probability": 10.09
+          "probability": 10.1
         }
       ],
       "odds": {
@@ -9149,7 +9149,7 @@
       "bookmakers": 0,
       "fair_odds": {
         "home": 2.68,
-        "draw": 3.43,
+        "draw": 3.42,
         "away": 2.99,
         "over_2_5": 2.2,
         "under_2_5": 1.83
@@ -9187,12 +9187,12 @@
       },
       "over_2_5": 68.78,
       "under_2_5": 31.22,
-      "btts_yes": 48.22,
-      "btts_no": 51.78,
+      "btts_yes": 48.21,
+      "btts_no": 51.79,
       "top_scores": [
         {
           "score": "3-0",
-          "probability": 11.71
+          "probability": 11.72
         },
         {
           "score": "2-0",
@@ -9214,7 +9214,7 @@
       "bookmakers": 0,
       "fair_odds": {
         "home": 1.36,
-        "draw": 6.74,
+        "draw": 6.75,
         "away": 8.63,
         "over_2_5": 1.45,
         "under_2_5": 3.2
@@ -9243,15 +9243,15 @@
       },
       "lambdas": {
         "home": 1.723,
-        "away": 0.969
+        "away": 0.968
       },
       "probabilities": {
         "home": 50.85,
         "draw": 25.88,
         "away": 23.27
       },
-      "over_2_5": 51.46,
-      "under_2_5": 48.54,
+      "over_2_5": 51.45,
+      "under_2_5": 48.55,
       "btts_yes": 52.08,
       "btts_no": 47.92,
       "top_scores": [
@@ -9345,7 +9345,7 @@
       "fair_odds": {
         "home": 2.18,
         "draw": 3.91,
-        "away": 3.51,
+        "away": 3.52,
         "over_2_5": 1.76,
         "under_2_5": 2.31
       },
@@ -9373,25 +9373,25 @@
       },
       "lambdas": {
         "home": 1.278,
-        "away": 1.803
+        "away": 1.802
       },
       "probabilities": {
         "home": 31.51,
         "draw": 24.02,
-        "away": 44.48
+        "away": 44.47
       },
-      "over_2_5": 57.94,
-      "under_2_5": 42.06,
-      "btts_yes": 61.21,
-      "btts_no": 38.79,
+      "over_2_5": 57.93,
+      "under_2_5": 42.07,
+      "btts_yes": 61.2,
+      "btts_no": 38.8,
       "top_scores": [
         {
           "score": "1-1",
-          "probability": 11.66
+          "probability": 11.67
         },
         {
           "score": "1-2",
-          "probability": 9.56
+          "probability": 9.55
         },
         {
           "score": "0-2",
@@ -9438,15 +9438,15 @@
       },
       "lambdas": {
         "home": 1.688,
-        "away": 1.871
+        "away": 1.872
       },
       "probabilities": {
         "home": 37.59,
         "draw": 22.97,
         "away": 39.44
       },
-      "over_2_5": 65.01,
-      "under_2_5": 34.99,
+      "over_2_5": 65.02,
+      "under_2_5": 34.98,
       "btts_yes": 69.68,
       "btts_no": 30.32,
       "top_scores": [
@@ -9506,14 +9506,14 @@
         "away": 1.913
       },
       "probabilities": {
-        "home": 33.12,
+        "home": 33.13,
         "draw": 23.21,
-        "away": 43.67
+        "away": 43.66
       },
       "over_2_5": 62.24,
       "under_2_5": 37.76,
-      "btts_yes": 66.01,
-      "btts_no": 33.99,
+      "btts_yes": 66.02,
+      "btts_no": 33.98,
       "top_scores": [
         {
           "score": "1-1",
@@ -9568,15 +9568,15 @@
       },
       "lambdas": {
         "home": 2.208,
-        "away": 0.619
+        "away": 0.62
       },
       "probabilities": {
-        "home": 65.93,
+        "home": 65.92,
         "draw": 19.66,
-        "away": 14.41
+        "away": 14.42
       },
-      "over_2_5": 53.6,
-      "under_2_5": 46.4,
+      "over_2_5": 53.59,
+      "under_2_5": 46.41,
       "btts_yes": 41.99,
       "btts_no": 58.01,
       "top_scores": [
@@ -9607,7 +9607,7 @@
         "draw": 5.09,
         "away": 6.94,
         "over_2_5": 1.87,
-        "under_2_5": 2.16
+        "under_2_5": 2.15
       },
       "value_bets": [],
       "best_value": null,
@@ -9638,7 +9638,7 @@
       "probabilities": {
         "home": 59.89,
         "draw": 20.69,
-        "away": 19.43
+        "away": 19.42
       },
       "over_2_5": 61.17,
       "under_2_5": 38.83,
@@ -9701,14 +9701,14 @@
         "away": 0.696
       },
       "probabilities": {
-        "home": 69.69,
-        "draw": 16.87,
+        "home": 69.7,
+        "draw": 16.86,
         "away": 13.44
       },
-      "over_2_5": 61.66,
-      "under_2_5": 38.34,
-      "btts_yes": 47.27,
-      "btts_no": 52.73,
+      "over_2_5": 61.65,
+      "under_2_5": 38.35,
+      "btts_yes": 47.26,
+      "btts_no": 52.74,
       "top_scores": [
         {
           "score": "2-0",
@@ -9762,18 +9762,18 @@
         "away": 1417.0
       },
       "lambdas": {
-        "home": 2.063,
+        "home": 2.062,
         "away": 0.824
       },
       "probabilities": {
-        "home": 60.19,
-        "draw": 21.71,
+        "home": 60.18,
+        "draw": 21.72,
         "away": 18.1
       },
-      "over_2_5": 54.66,
-      "under_2_5": 45.34,
-      "btts_yes": 49.96,
-      "btts_no": 50.04,
+      "over_2_5": 54.65,
+      "under_2_5": 45.35,
+      "btts_yes": 49.95,
+      "btts_no": 50.05,
       "top_scores": [
         {
           "score": "2-0",
@@ -9799,10 +9799,10 @@
       "bookmakers": 0,
       "fair_odds": {
         "home": 1.66,
-        "draw": 4.61,
-        "away": 5.53,
+        "draw": 4.6,
+        "away": 5.52,
         "over_2_5": 1.83,
-        "under_2_5": 2.21
+        "under_2_5": 2.2
       },
       "value_bets": [],
       "best_value": null,
@@ -9827,13 +9827,13 @@
         "away": 1464.7
       },
       "lambdas": {
-        "home": 1.855,
+        "home": 1.854,
         "away": 0.993
       },
       "probabilities": {
-        "home": 53.82,
-        "draw": 23.72,
-        "away": 22.46
+        "home": 53.81,
+        "draw": 23.73,
+        "away": 22.47
       },
       "over_2_5": 54.01,
       "under_2_5": 45.99,
@@ -9864,7 +9864,7 @@
       "bookmakers": 0,
       "fair_odds": {
         "home": 1.86,
-        "draw": 4.22,
+        "draw": 4.21,
         "away": 4.45,
         "over_2_5": 1.85,
         "under_2_5": 2.17
@@ -9892,7 +9892,7 @@
         "away": 1522.9
       },
       "lambdas": {
-        "home": 1.722,
+        "home": 1.721,
         "away": 1.182
       },
       "probabilities": {
@@ -9902,8 +9902,8 @@
       },
       "over_2_5": 55.2,
       "under_2_5": 44.8,
-      "btts_yes": 57.98,
-      "btts_no": 42.02,
+      "btts_yes": 57.97,
+      "btts_no": 42.03,
       "top_scores": [
         {
           "score": "1-1",
@@ -9957,7 +9957,7 @@
         "away": 1487.5
       },
       "lambdas": {
-        "home": 2.751,
+        "home": 2.75,
         "away": 0.702
       },
       "probabilities": {
@@ -9967,8 +9967,8 @@
       },
       "over_2_5": 63.49,
       "under_2_5": 36.51,
-      "btts_yes": 47.86,
-      "btts_no": 52.14,
+      "btts_yes": 47.85,
+      "btts_no": 52.15,
       "top_scores": [
         {
           "score": "2-0",
@@ -10022,18 +10022,18 @@
         "away": 1893.4
       },
       "lambdas": {
-        "home": 1.132,
+        "home": 1.131,
         "away": 1.993
       },
       "probabilities": {
         "home": 27.09,
-        "draw": 22.81,
+        "draw": 22.82,
         "away": 50.09
       },
-      "over_2_5": 58.63,
-      "under_2_5": 41.37,
-      "btts_yes": 59.44,
-      "btts_no": 40.56,
+      "over_2_5": 58.62,
+      "under_2_5": 41.38,
+      "btts_yes": 59.43,
+      "btts_no": 40.57,
       "top_scores": [
         {
           "score": "1-1",
@@ -10045,7 +10045,7 @@
         },
         {
           "score": "0-2",
-          "probability": 8.76
+          "probability": 8.77
         }
       ],
       "odds": {
@@ -10102,7 +10102,7 @@
       "top_scores": [
         {
           "score": "1-1",
-          "probability": 10.59
+          "probability": 10.6
         },
         {
           "score": "1-2",
@@ -10152,16 +10152,16 @@
         "away": 1364.6
       },
       "lambdas": {
-        "home": 2.807,
+        "home": 2.806,
         "away": 0.497
       },
       "probabilities": {
         "home": 72.98,
         "draw": 15.57,
-        "away": 11.45
+        "away": 11.46
       },
-      "over_2_5": 59.88,
-      "under_2_5": 40.12,
+      "over_2_5": 59.87,
+      "under_2_5": 40.13,
       "btts_yes": 37.4,
       "btts_no": 62.6,
       "top_scores": [
@@ -10175,7 +10175,7 @@
         },
         {
           "score": "4-0",
-          "probability": 9.78
+          "probability": 9.77
         }
       ],
       "odds": {
@@ -10221,14 +10221,14 @@
         "away": 1.117
       },
       "probabilities": {
-        "home": 67.5,
+        "home": 67.51,
         "draw": 16.77,
         "away": 15.73
       },
       "over_2_5": 71.94,
       "under_2_5": 28.06,
-      "btts_yes": 64.88,
-      "btts_no": 35.12,
+      "btts_yes": 64.87,
+      "btts_no": 35.13,
       "top_scores": [
         {
           "score": "3-1",
@@ -10240,7 +10240,7 @@
         },
         {
           "score": "3-0",
-          "probability": 7.62
+          "probability": 7.63
         }
       ],
       "odds": {
@@ -10287,11 +10287,11 @@
       },
       "probabilities": {
         "home": 17.17,
-        "draw": 21.57,
+        "draw": 21.56,
         "away": 61.26
       },
-      "over_2_5": 50.26,
-      "under_2_5": 49.74,
+      "over_2_5": 50.27,
+      "under_2_5": 49.73,
       "btts_yes": 41.08,
       "btts_no": 58.92,
       "top_scores": [
@@ -10355,10 +10355,10 @@
         "draw": 28.95,
         "away": 34.34
       },
-      "over_2_5": 44.35,
-      "under_2_5": 55.65,
-      "btts_yes": 49.92,
-      "btts_no": 50.08,
+      "over_2_5": 44.34,
+      "under_2_5": 55.66,
+      "btts_yes": 49.91,
+      "btts_no": 50.09,
       "top_scores": [
         {
           "score": "1-1",
@@ -10366,7 +10366,7 @@
         },
         {
           "score": "0-0",
-          "probability": 10.07
+          "probability": 10.08
         },
         {
           "score": "1-0",
@@ -10386,7 +10386,7 @@
         "home": 2.72,
         "draw": 3.45,
         "away": 2.91,
-        "over_2_5": 2.25,
+        "over_2_5": 2.26,
         "under_2_5": 1.8
       },
       "value_bets": [],
@@ -10413,17 +10413,17 @@
       },
       "lambdas": {
         "home": 1.787,
-        "away": 1.146
+        "away": 1.145
       },
       "probabilities": {
-        "home": 48.68,
+        "home": 48.69,
         "draw": 25.18,
-        "away": 26.14
+        "away": 26.13
       },
       "over_2_5": 54.29,
       "under_2_5": 45.71,
-      "btts_yes": 57.81,
-      "btts_no": 42.19,
+      "btts_yes": 57.8,
+      "btts_no": 42.2,
       "top_scores": [
         {
           "score": "1-1",
@@ -10552,8 +10552,8 @@
       },
       "over_2_5": 66.98,
       "under_2_5": 33.02,
-      "btts_yes": 46.65,
-      "btts_no": 53.35,
+      "btts_yes": 46.64,
+      "btts_no": 53.36,
       "top_scores": [
         {
           "score": "3-0",
@@ -10561,7 +10561,7 @@
         },
         {
           "score": "2-0",
-          "probability": 11.34
+          "probability": 11.35
         },
         {
           "score": "4-0",
@@ -10580,7 +10580,7 @@
       "fair_odds": {
         "home": 1.36,
         "draw": 6.91,
-        "away": 8.5,
+        "away": 8.51,
         "over_2_5": 1.49,
         "under_2_5": 3.03
       },
@@ -10611,14 +10611,14 @@
         "away": 1.412
       },
       "probabilities": {
-        "home": 31.43,
+        "home": 31.42,
         "draw": 27.97,
-        "away": 40.6
+        "away": 40.61
       },
       "over_2_5": 46.56,
       "under_2_5": 53.44,
-      "btts_yes": 51.53,
-      "btts_no": 48.47,
+      "btts_yes": 51.52,
+      "btts_no": 48.48,
       "top_scores": [
         {
           "score": "1-1",
@@ -10678,7 +10678,7 @@
       "probabilities": {
         "home": 29.21,
         "draw": 26.58,
-        "away": 44.2
+        "away": 44.21
       },
       "over_2_5": 50.1,
       "under_2_5": 49.9,
@@ -10810,8 +10810,8 @@
         "draw": 24.12,
         "away": 24.95
       },
-      "over_2_5": 58.04,
-      "under_2_5": 41.96,
+      "over_2_5": 58.03,
+      "under_2_5": 41.97,
       "btts_yes": 60.99,
       "btts_no": 39.01,
       "top_scores": [
@@ -10868,17 +10868,17 @@
       },
       "lambdas": {
         "home": 1.45,
-        "away": 1.443
+        "away": 1.442
       },
       "probabilities": {
-        "home": 39.08,
+        "home": 39.09,
         "draw": 26.22,
         "away": 34.69
       },
-      "over_2_5": 54.03,
-      "under_2_5": 45.97,
-      "btts_yes": 59.53,
-      "btts_no": 40.47,
+      "over_2_5": 54.02,
+      "under_2_5": 45.98,
+      "btts_yes": 59.52,
+      "btts_no": 40.48,
       "top_scores": [
         {
           "score": "1-1",
@@ -10907,7 +10907,7 @@
         "draw": 3.81,
         "away": 2.88,
         "over_2_5": 1.85,
-        "under_2_5": 2.18
+        "under_2_5": 2.17
       },
       "value_bets": [],
       "best_value": null,
@@ -10940,8 +10940,8 @@
         "draw": 22.63,
         "away": 45.28
       },
-      "over_2_5": 66.68,
-      "under_2_5": 33.32,
+      "over_2_5": 66.67,
+      "under_2_5": 33.33,
       "btts_yes": 70.91,
       "btts_no": 29.09,
       "top_scores": [
@@ -11001,7 +11001,7 @@
         "away": 1.8
       },
       "probabilities": {
-        "home": 30.53,
+        "home": 30.54,
         "draw": 24.87,
         "away": 44.6
       },
@@ -11033,7 +11033,7 @@
       "odds_source": "openfootball",
       "bookmakers": 0,
       "fair_odds": {
-        "home": 3.28,
+        "home": 3.27,
         "draw": 4.02,
         "away": 2.24,
         "over_2_5": 1.78,
@@ -11063,7 +11063,7 @@
       },
       "lambdas": {
         "home": 2.282,
-        "away": 1.074
+        "away": 1.073
       },
       "probabilities": {
         "home": 58.94,
@@ -11072,8 +11072,8 @@
       },
       "over_2_5": 61.31,
       "under_2_5": 38.69,
-      "btts_yes": 59.89,
-      "btts_no": 40.11,
+      "btts_yes": 59.88,
+      "btts_no": 40.12,
       "top_scores": [
         {
           "score": "2-1",
@@ -11081,11 +11081,11 @@
         },
         {
           "score": "1-1",
-          "probability": 9.48
+          "probability": 9.49
         },
         {
           "score": "2-0",
-          "probability": 9.16
+          "probability": 9.17
         }
       ],
       "odds": {
@@ -11128,21 +11128,21 @@
       },
       "lambdas": {
         "home": 1.749,
-        "away": 1.062
+        "away": 1.063
       },
       "probabilities": {
-        "home": 50.63,
+        "home": 50.64,
         "draw": 25.33,
         "away": 24.03
       },
-      "over_2_5": 52.59,
-      "under_2_5": 47.41,
-      "btts_yes": 55.12,
-      "btts_no": 44.88,
+      "over_2_5": 52.61,
+      "under_2_5": 47.39,
+      "btts_yes": 55.14,
+      "btts_no": 44.86,
       "top_scores": [
         {
           "score": "1-1",
-          "probability": 12.32
+          "probability": 12.31
         },
         {
           "score": "2-1",
@@ -11150,7 +11150,7 @@
         },
         {
           "score": "1-0",
-          "probability": 9.49
+          "probability": 9.48
         }
       ],
       "odds": {
@@ -11163,7 +11163,7 @@
       "odds_source": "openfootball",
       "bookmakers": 0,
       "fair_odds": {
-        "home": 1.98,
+        "home": 1.97,
         "draw": 3.95,
         "away": 4.16,
         "over_2_5": 1.9,
@@ -11257,22 +11257,22 @@
         "away": 1550.0
       },
       "lambdas": {
-        "home": 2.596,
+        "home": 2.595,
         "away": 0.883
       },
       "probabilities": {
-        "home": 66.09,
-        "draw": 18.85,
+        "home": 66.08,
+        "draw": 18.86,
         "away": 15.06
       },
-      "over_2_5": 62.95,
-      "under_2_5": 37.05,
-      "btts_yes": 54.96,
-      "btts_no": 45.04,
+      "over_2_5": 62.94,
+      "under_2_5": 37.06,
+      "btts_yes": 54.95,
+      "btts_no": 45.05,
       "top_scores": [
         {
           "score": "2-0",
-          "probability": 10.57
+          "probability": 10.58
         },
         {
           "score": "2-1",
@@ -11326,14 +11326,14 @@
         "away": 1.705
       },
       "probabilities": {
-        "home": 28.16,
+        "home": 28.15,
         "draw": 25.68,
-        "away": 46.16
+        "away": 46.17
       },
-      "over_2_5": 51.33,
-      "under_2_5": 48.67,
-      "btts_yes": 53.88,
-      "btts_no": 46.12,
+      "over_2_5": 51.32,
+      "under_2_5": 48.68,
+      "btts_yes": 53.87,
+      "btts_no": 46.13,
       "top_scores": [
         {
           "score": "1-1",
@@ -11341,7 +11341,7 @@
         },
         {
           "score": "0-1",
-          "probability": 9.92
+          "probability": 9.93
         },
         {
           "score": "1-2",
@@ -11395,14 +11395,14 @@
         "draw": 19.81,
         "away": 14.62
       },
-      "over_2_5": 58.16,
-      "under_2_5": 41.84,
-      "btts_yes": 46.71,
-      "btts_no": 53.29,
+      "over_2_5": 58.15,
+      "under_2_5": 41.85,
+      "btts_yes": 46.7,
+      "btts_no": 53.3,
       "top_scores": [
         {
           "score": "2-0",
-          "probability": 13.12
+          "probability": 13.13
         },
         {
           "score": "3-0",
@@ -11423,7 +11423,7 @@
       "odds_source": "openfootball",
       "bookmakers": 0,
       "fair_odds": {
-        "home": 1.53,
+        "home": 1.52,
         "draw": 5.05,
         "away": 6.84,
         "over_2_5": 1.72,
@@ -11456,7 +11456,7 @@
         "away": 1.254
       },
       "probabilities": {
-        "home": 45.6,
+        "home": 45.61,
         "draw": 25.78,
         "away": 28.61
       },
@@ -11467,7 +11467,7 @@
       "top_scores": [
         {
           "score": "1-1",
-          "probability": 12.24
+          "probability": 12.23
         },
         {
           "score": "2-1",
@@ -11490,7 +11490,7 @@
       "fair_odds": {
         "home": 2.19,
         "draw": 3.88,
-        "away": 3.49,
+        "away": 3.5,
         "over_2_5": 1.78,
         "under_2_5": 2.28
       },
@@ -11518,17 +11518,17 @@
       },
       "lambdas": {
         "home": 1.615,
-        "away": 0.971
+        "away": 0.97
       },
       "probabilities": {
-        "home": 48.82,
+        "home": 48.83,
         "draw": 26.78,
-        "away": 24.4
+        "away": 24.39
       },
-      "over_2_5": 49.5,
-      "under_2_5": 50.5,
-      "btts_yes": 50.94,
-      "btts_no": 49.06,
+      "over_2_5": 49.49,
+      "under_2_5": 50.51,
+      "btts_yes": 50.92,
+      "btts_no": 49.08,
       "top_scores": [
         {
           "score": "1-1",
@@ -11540,7 +11540,7 @@
         },
         {
           "score": "2-0",
-          "probability": 9.84
+          "probability": 9.85
         }
       ],
       "odds": {
@@ -11586,9 +11586,9 @@
         "away": 1.513
       },
       "probabilities": {
-        "home": 32.06,
+        "home": 32.07,
         "draw": 27.15,
-        "away": 40.79
+        "away": 40.78
       },
       "over_2_5": 51.48,
       "under_2_5": 48.52,
@@ -11651,7 +11651,7 @@
         "away": 1.93
       },
       "probabilities": {
-        "home": 24.74,
+        "home": 24.73,
         "draw": 24.28,
         "away": 50.99
       },
@@ -11716,14 +11716,14 @@
         "away": 1.163
       },
       "probabilities": {
-        "home": 41.79,
+        "home": 41.78,
         "draw": 27.83,
         "away": 30.39
       },
-      "over_2_5": 49.46,
-      "under_2_5": 50.54,
-      "btts_yes": 53.35,
-      "btts_no": 46.65,
+      "over_2_5": 49.45,
+      "under_2_5": 50.55,
+      "btts_yes": 53.34,
+      "btts_no": 46.66,
       "top_scores": [
         {
           "score": "1-1",
@@ -11731,7 +11731,7 @@
         },
         {
           "score": "1-0",
-          "probability": 9.65
+          "probability": 9.66
         },
         {
           "score": "2-1",
@@ -11778,25 +11778,25 @@
       },
       "lambdas": {
         "home": 1.157,
-        "away": 1.711
+        "away": 1.71
       },
       "probabilities": {
         "home": 29.32,
         "draw": 25.86,
-        "away": 44.83
+        "away": 44.81
       },
-      "over_2_5": 54.59,
-      "under_2_5": 45.41,
-      "btts_yes": 57.23,
-      "btts_no": 42.77,
+      "over_2_5": 54.58,
+      "under_2_5": 45.42,
+      "btts_yes": 57.22,
+      "btts_no": 42.78,
       "top_scores": [
         {
           "score": "1-1",
-          "probability": 12.39
+          "probability": 12.4
         },
         {
           "score": "1-2",
-          "probability": 9.64
+          "probability": 9.63
         },
         {
           "score": "0-1",
@@ -11843,21 +11843,21 @@
       },
       "lambdas": {
         "home": 1.295,
-        "away": 1.521
+        "away": 1.52
       },
       "probabilities": {
-        "home": 34.15,
-        "draw": 26.75,
+        "home": 34.14,
+        "draw": 26.76,
         "away": 39.1
       },
-      "over_2_5": 53.69,
-      "under_2_5": 46.31,
-      "btts_yes": 57.85,
-      "btts_no": 42.15,
+      "over_2_5": 53.68,
+      "under_2_5": 46.32,
+      "btts_yes": 57.83,
+      "btts_no": 42.17,
       "top_scores": [
         {
           "score": "1-1",
-          "probability": 12.97
+          "probability": 12.98
         },
         {
           "score": "1-2",
@@ -11972,22 +11972,22 @@
         "away": 1639.5
       },
       "lambdas": {
-        "home": 2.065,
-        "away": 2.033
+        "home": 2.064,
+        "away": 2.032
       },
       "probabilities": {
-        "home": 40.1,
+        "home": 40.11,
         "draw": 22.59,
-        "away": 37.31
+        "away": 37.3
       },
-      "over_2_5": 70.2,
-      "under_2_5": 29.8,
-      "btts_yes": 76.33,
-      "btts_no": 23.67,
+      "over_2_5": 70.18,
+      "under_2_5": 29.82,
+      "btts_yes": 76.31,
+      "btts_no": 23.69,
       "top_scores": [
         {
           "score": "1-1",
-          "probability": 7.73
+          "probability": 7.74
         },
         {
           "score": "2-2",
@@ -12012,7 +12012,7 @@
         "draw": 4.43,
         "away": 2.68,
         "over_2_5": 1.42,
-        "under_2_5": 3.36
+        "under_2_5": 3.35
       },
       "value_bets": [],
       "best_value": null,
@@ -12041,14 +12041,14 @@
         "away": 1.309
       },
       "probabilities": {
-        "home": 43.86,
+        "home": 43.85,
         "draw": 25.72,
         "away": 30.42
       },
-      "over_2_5": 55.02,
-      "under_2_5": 44.98,
-      "btts_yes": 60.22,
-      "btts_no": 39.78,
+      "over_2_5": 55.01,
+      "under_2_5": 44.99,
+      "btts_yes": 60.21,
+      "btts_no": 39.79,
       "top_scores": [
         {
           "score": "1-1",
@@ -12108,10 +12108,10 @@
       "probabilities": {
         "home": 46.77,
         "draw": 26.72,
-        "away": 26.52
+        "away": 26.51
       },
-      "over_2_5": 49.08,
-      "under_2_5": 50.92,
+      "over_2_5": 49.09,
+      "under_2_5": 50.91,
       "btts_yes": 52.88,
       "btts_no": 47.12,
       "top_scores": [
@@ -12167,18 +12167,18 @@
         "away": 1787.4
       },
       "lambdas": {
-        "home": 0.732,
+        "home": 0.731,
         "away": 3.068
       },
       "probabilities": {
         "home": 14.6,
-        "draw": 15.55,
+        "draw": 15.54,
         "away": 69.86
       },
       "over_2_5": 66.41,
       "under_2_5": 33.59,
-      "btts_yes": 49.97,
-      "btts_no": 50.03,
+      "btts_yes": 49.96,
+      "btts_no": 50.04,
       "top_scores": [
         {
           "score": "0-3",
@@ -12240,10 +12240,10 @@
         "draw": 17.59,
         "away": 13.02
       },
-      "over_2_5": 58.26,
-      "under_2_5": 41.74,
-      "btts_yes": 42.4,
-      "btts_no": 57.6,
+      "over_2_5": 58.25,
+      "under_2_5": 41.75,
+      "btts_yes": 42.39,
+      "btts_no": 57.61,
       "top_scores": [
         {
           "score": "2-0",
@@ -12297,16 +12297,16 @@
         "away": 1398.2
       },
       "lambdas": {
-        "home": 2.146,
+        "home": 2.145,
         "away": 0.814
       },
       "probabilities": {
-        "home": 60.24,
+        "home": 60.23,
         "draw": 21.96,
-        "away": 17.8
+        "away": 17.81
       },
-      "over_2_5": 54.71,
-      "under_2_5": 45.29,
+      "over_2_5": 54.7,
+      "under_2_5": 45.3,
       "btts_yes": 50.12,
       "btts_no": 49.88,
       "top_scores": [
@@ -12362,7 +12362,7 @@
         "away": 1453.1
       },
       "lambdas": {
-        "home": 2.294,
+        "home": 2.293,
         "away": 0.598
       },
       "probabilities": {
@@ -12428,21 +12428,21 @@
       },
       "lambdas": {
         "home": 1.293,
-        "away": 1.58
+        "away": 1.579
       },
       "probabilities": {
-        "home": 33.1,
+        "home": 33.11,
         "draw": 26.26,
-        "away": 40.64
+        "away": 40.63
       },
-      "over_2_5": 53.27,
-      "under_2_5": 46.73,
-      "btts_yes": 58.68,
-      "btts_no": 41.32,
+      "over_2_5": 53.26,
+      "under_2_5": 46.74,
+      "btts_yes": 58.67,
+      "btts_no": 41.33,
       "top_scores": [
         {
           "score": "1-1",
-          "probability": 12.71
+          "probability": 12.72
         },
         {
           "score": "1-2",
@@ -12450,7 +12450,7 @@
         },
         {
           "score": "0-1",
-          "probability": 8.04
+          "probability": 8.05
         }
       ],
       "odds": {
@@ -12493,17 +12493,17 @@
       },
       "lambdas": {
         "home": 1.082,
-        "away": 2.251
+        "away": 2.252
       },
       "probabilities": {
         "home": 22.79,
-        "draw": 21.95,
+        "draw": 21.94,
         "away": 55.26
       },
-      "over_2_5": 60.59,
-      "under_2_5": 39.41,
-      "btts_yes": 59.94,
-      "btts_no": 40.06,
+      "over_2_5": 60.6,
+      "under_2_5": 39.4,
+      "btts_yes": 59.95,
+      "btts_no": 40.05,
       "top_scores": [
         {
           "score": "1-2",
@@ -12511,7 +12511,7 @@
         },
         {
           "score": "1-1",
-          "probability": 9.64
+          "probability": 9.63
         },
         {
           "score": "0-2",
@@ -12567,8 +12567,8 @@
       },
       "over_2_5": 39.34,
       "under_2_5": 60.66,
-      "btts_yes": 43.93,
-      "btts_no": 56.07,
+      "btts_yes": 43.94,
+      "btts_no": 56.06,
       "top_scores": [
         {
           "score": "1-1",
@@ -12576,7 +12576,7 @@
         },
         {
           "score": "0-0",
-          "probability": 12.97
+          "probability": 12.96
         },
         {
           "score": "1-0",
@@ -12598,6 +12598,71 @@
         "away": 3.42,
         "over_2_5": 2.54,
         "under_2_5": 1.65
+      },
+      "value_bets": [],
+      "best_value": null,
+      "is_value_bet": false,
+      "value_threshold": 5.0
+    },
+    {
+      "id": "m_ecea89952c4",
+      "league_code": "E0",
+      "league": "Premier League",
+      "league_long": "Premier League (Angleterre)",
+      "country": "Angleterre",
+      "date": "2027-01-07",
+      "time": "20:00",
+      "kickoff": "2027-01-07T19:00:00Z",
+      "kickoff_utc": "2027-01-07T19:00:00Z",
+      "CommenceTimeUTC": null,
+      "home_team": "Man United",
+      "away_team": "Newcastle",
+      "elo": {
+        "home": 1488.1,
+        "away": 1522.9
+      },
+      "lambdas": {
+        "home": 1.812,
+        "away": 1.372
+      },
+      "probabilities": {
+        "home": 45.69,
+        "draw": 24.95,
+        "away": 29.36
+      },
+      "over_2_5": 59.81,
+      "under_2_5": 40.19,
+      "btts_yes": 63.36,
+      "btts_no": 36.64,
+      "top_scores": [
+        {
+          "score": "1-1",
+          "probability": 11.35
+        },
+        {
+          "score": "2-1",
+          "probability": 9.35
+        },
+        {
+          "score": "1-2",
+          "probability": 7.08
+        }
+      ],
+      "odds": {
+        "home": null,
+        "draw": null,
+        "away": null,
+        "over_2_5": null,
+        "under_2_5": null
+      },
+      "odds_source": "openfootball",
+      "bookmakers": 0,
+      "fair_odds": {
+        "home": 2.19,
+        "draw": 4.01,
+        "away": 3.41,
+        "over_2_5": 1.67,
+        "under_2_5": 2.49
       },
       "value_bets": [],
       "best_value": null,
